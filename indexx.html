@@ -1,0 +1,2403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#05110e" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>ميثاق | المنهج الشامل للهيبة والحكمة والانضباط</title>
+  <style>
+    :root {
+      --bg: #05110e;
+      --bg-grad: radial-gradient(circle at top right, #0e3529 0%, #05110e 62%);
+      --bg2: #0a1d17;
+      --card-rgb: 11, 30, 24;
+      --card-alpha: 0.92;
+      --card: rgba(var(--card-rgb), var(--card-alpha));
+      --border: rgba(234, 185, 76, 0.25);
+      --text: #f3f7f4;
+      --muted: #93b3a6;
+      --gold: #eab94c;
+      --cyan: #36dfb1;
+      --green: #24dc92;
+      --red: #ff5570;
+      --purple: #b288ff;
+      --orange: #ff9950;
+      --hero-bg: linear-gradient(145deg, #09241c 0%, #10382b 58%, #081e17 100%);
+      --radius: 18px;
+      --base-font: 15px;
+      --font-fam: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      --card-blur: 10px;
+      --bg-dim: 0.65;
+      --pattern-svg: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23eab94c' stroke-opacity='0.06' stroke-width='0.7'%3E%3Cpolygon points='30,4 37,23 56,30 37,37 30,56 23,37 4,30 23,23'/%3E%3Ccircle cx='30' cy='30' r='10'/%3E%3C/g%3E%3C/svg%3E");
+      --pattern-size: 60px 60px;
+    }
+
+    /* THEMES */
+    body.theme-royal {
+      --bg: #041016; --bg-grad: radial-gradient(circle at top right, #0e3a44 0%, #051620 55%, #041016 100%);
+      --bg2: #081e28; --card-rgb: 9, 28, 38; --border: rgba(242, 194, 82, 0.28);
+      --text: #f4f9fb; --muted: #93b7c4; --gold: #f2c252; --cyan: #42e8d6;
+      --hero-bg: linear-gradient(145deg, #07222c 0%, #0f3f4a 55%, #071d26 100%);
+    }
+    body.theme-sapphire {
+      --bg: #070b15; --bg-grad: radial-gradient(circle at top right, #16274d 0%, #070b15 58%);
+      --bg2: #0d1527; --card-rgb: 17, 27, 48; --border: rgba(110, 180, 255, 0.24);
+      --text: #f0f6ff; --muted: #8ea3c9; --gold: #f5bc42; --cyan: #2fd8ff;
+      --hero-bg: linear-gradient(145deg, #101d38 0%, #1a2d52 60%, #12203b 100%);
+    }
+    body.theme-amoled {
+      --bg: #000000; --bg-grad: radial-gradient(circle at top right, #111916 0%, #000000 55%);
+      --bg2: #0a0d0c; --card-rgb: 15, 19, 18; --border: rgba(234, 185, 76, 0.22);
+      --text: #f3f6f4; --muted: #8fa39b; --gold: #eab94c; --cyan: #36dfb1;
+      --hero-bg: linear-gradient(145deg, #0b110f 0%, #131c19 100%);
+    }
+    body.theme-desert {
+      --bg: #140f0a; --bg-grad: radial-gradient(circle at top right, #362514 0%, #140f0a 60%);
+      --bg2: #1f170f; --card-rgb: 36, 26, 17; --border: rgba(242, 184, 87, 0.3);
+      --text: #fbf6ee; --muted: #c2ab8f; --gold: #f2b857; --cyan: #57d6b3;
+      --hero-bg: linear-gradient(145deg, #2b1e12 0%, #402b18 60%, #1f160d 100%);
+    }
+    body.theme-olive {
+      --bg: #0c120b; --bg-grad: radial-gradient(circle at top right, #23331e 0%, #0c120b 60%);
+      --bg2: #151f13; --card-rgb: 23, 33, 21; --border: rgba(209, 184, 102, 0.28);
+      --text: #f3f6f0; --muted: #a1b39b; --gold: #d9be64; --cyan: #7be0a0;
+      --hero-bg: linear-gradient(145deg, #182415 0%, #273822 60%, #131c11 100%);
+    }
+    body.theme-burgundy {
+      --bg: #14070c; --bg-grad: radial-gradient(circle at top right, #3d1221 0%, #14070c 60%);
+      --bg2: #210c14; --card-rgb: 38, 14, 23; --border: rgba(235, 186, 103, 0.28);
+      --text: #fcf3f6; --muted: #c49ba9; --gold: #ebbe67; --cyan: #5be0c2;
+      --hero-bg: linear-gradient(145deg, #2b0d18 0%, #471628 60%, #1f0a12 100%);
+    }
+    body.theme-light {
+      --bg: #f4f1ea; --bg-grad: radial-gradient(circle at top right, #e5efe9 0%, #f4f1ea 65%);
+      --bg2: #ebe6dc; --card-rgb: 255, 255, 255; --card-alpha: 0.94;
+      --border: rgba(16, 86, 63, 0.2); --text: #16241f; --muted: #556b62;
+      --gold: #a87414; --cyan: #0e8a6b; --green: #0f8f57; --red: #d4314c; --purple: #6b46c1;
+      --hero-bg: linear-gradient(145deg, #ffffff 0%, #edf6f1 60%, #f9f6ee 100%);
+    }
+
+    /* PATTERNS */
+    body.pat-dots {
+      --pattern-svg: radial-gradient(rgba(234, 185, 76, 0.14) 1px, transparent 1px);
+      --pattern-size: 22px 22px;
+    }
+    body.pat-grid {
+      --pattern-svg: linear-gradient(rgba(234,185,76,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(234,185,76,0.06) 1px, transparent 1px);
+      --pattern-size: 28px 28px;
+    }
+    body.pat-clean { --pattern-svg: none; }
+
+    /* CARD STYLES */
+    body.style-solid { --card-alpha: 0.99; --card-blur: 0px; }
+    body.style-glass { --card-alpha: 0.72; --card-blur: 14px; }
+    body.style-outlined .card, body.style-outlined .hero, body.style-outlined .wisdom-card {
+      border-width: 1.8px; border-color: var(--gold);
+    }
+
+    /* DENSITY */
+    body.density-compact .card { padding: 10px; margin-bottom: 8px; }
+    body.density-compact .task-item { padding: 8px; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html { font-size: var(--base-font); }
+
+    body {
+      font-family: var(--font-fam);
+      background-color: var(--bg);
+      background-image: var(--pattern-svg), var(--bg-grad);
+      background-size: var(--pattern-size), 100% 100%;
+      background-attachment: fixed;
+      color: var(--text);
+      min-height: 100vh;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px));
+      line-height: 1.55;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* CUSTOM WALLPAPER LAYER */
+    #customBgLayer {
+      position: fixed; inset: 0; z-index: -2;
+      background-size: cover; background-position: center; background-repeat: no-repeat;
+      display: none;
+    }
+    #customBgDim {
+      position: fixed; inset: 0; z-index: -1;
+      background: rgba(0, 0, 0, var(--bg-dim));
+      display: none;
+    }
+    body.has-wallpaper #customBgLayer, body.has-wallpaper #customBgDim { display: block; }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 12px; }
+    #confettiCanvas { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 500; }
+
+    /* DUAL MODE / QUICK HIDE BAR */
+    .mode-bar {
+      display: grid; grid-template-columns: 1fr 1fr auto; gap: 6px;
+      margin-bottom: 11px; background: var(--card); border: 1px solid var(--border);
+      padding: 5px; border-radius: calc(var(--radius) - 2px); backdrop-filter: blur(var(--card-blur));
+    }
+    .mode-pill {
+      border: 1px solid transparent; background: transparent; color: var(--muted);
+      padding: 8px 6px; border-radius: calc(var(--radius) - 6px); font-family: inherit;
+      font-size: 0.78rem; font-weight: 800; cursor: pointer;
+    }
+    .mode-pill.active-priv { background: rgba(234, 185, 76, 0.2); border-color: var(--gold); color: var(--text); }
+    .mode-pill.active-pub { background: rgba(54, 223, 177, 0.2); border-color: var(--cyan); color: var(--text); }
+    .hide-btn {
+      background: rgba(255, 85, 112, 0.16); border: 1px solid rgba(255, 85, 112, 0.45);
+      color: var(--red); border-radius: calc(var(--radius) - 6px); padding: 0 11px;
+      font-family: inherit; font-size: 0.76rem; font-weight: 800; cursor: pointer;
+    }
+
+    .shell { display: none; }
+    .shell.active { display: block; animation: fadeIn 0.2s ease; }
+
+    /* PUBLIC CALM SHELL */
+    .calm-clock-card {
+      background: var(--hero-bg); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 28px 16px; text-align: center; margin-bottom: 12px;
+    }
+    .calm-time { font-size: 2.8rem; font-weight: 900; unicode-bidi: isolate; }
+    .calm-date { font-size: 0.9rem; color: var(--muted); margin-top: 4px; }
+    .app-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 8px; }
+    @media (min-width: 580px) { .app-grid { grid-template-columns: repeat(4, 1fr); } }
+    .app-tile {
+      background: var(--card); border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px);
+      padding: 14px 8px; text-align: center; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .app-tile:hover { border-color: var(--gold); }
+
+    /* OVERLAYS */
+    .fullscreen-overlay {
+      position: fixed; inset: 0; z-index: 360;
+      background: var(--bg); background-image: var(--bg-grad);
+      display: none; align-items: center; justify-content: center; padding: 16px; overflow-y: auto;
+    }
+    .fullscreen-overlay.show { display: flex; }
+    .onboard-card {
+      width: 100%; max-width: 480px; background: var(--card);
+      border: 1.5px solid var(--gold); border-radius: 22px; padding: 20px 16px;
+      box-shadow: 0 18px 46px rgba(0,0,0,0.5);
+    }
+    .onboard-card h1 { font-size: 1.2rem; color: var(--gold); text-align: center; margin-bottom: 5px; }
+    .onboard-card p.sub { font-size: 0.78rem; color: var(--muted); text-align: center; margin-bottom: 14px; }
+
+    /* FORM ELEMENTS */
+    .field-grp { margin-bottom: 10px; }
+    .field-grp label { display: block; font-size: 0.75rem; font-weight: 800; color: var(--gold); margin-bottom: 4px; }
+    input[type="text"], input[type="number"], input[type="date"], input[type="password"], select, textarea {
+      width: 100%; background: var(--bg2); border: 1px solid var(--border);
+      color: var(--text); padding: 9px 11px; border-radius: 11px;
+      font-family: inherit; font-size: 0.84rem;
+    }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); }
+    input[type="range"] { width: 100%; accent-color: var(--gold); cursor: pointer; }
+    input[type="color"] { width: 42px; height: 34px; border: 1px solid var(--border); border-radius: 8px; background: none; cursor: pointer; }
+
+    .input-row { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 8px; }
+    .input-row > * { flex: 1; min-width: 110px; }
+    .input-row > button { flex: none; }
+
+    .btn-row { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 9px; }
+    .btn {
+      border: none; border-radius: 11px; padding: 8px 13px;
+      font-size: 0.78rem; font-weight: 800; cursor: pointer; font-family: inherit;
+      transition: transform 0.12s ease, opacity 0.15s;
+    }
+    .btn:active { transform: scale(0.96); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-gold { background: var(--gold); color: #161002; }
+    .btn-cyan { background: var(--cyan); color: #031a13; }
+    .btn-green { background: var(--green); color: #031b11; }
+    .btn-red { background: var(--red); color: #fff; }
+    .btn-purple { background: var(--purple); color: #120624; }
+    .btn-ghost { background: rgba(128,128,128,0.12); color: var(--text); border: 1px solid var(--border); }
+
+    /* CARDS */
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px; margin-bottom: 12px;
+      backdrop-filter: blur(var(--card-blur));
+      box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+    }
+    .card-title {
+      font-size: 0.92rem; font-weight: 800; color: var(--gold);
+      display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+      margin-bottom: 9px;
+    }
+    .badge {
+      font-size: 0.68rem; padding: 2px 9px; border-radius: 99px;
+      background: rgba(54, 223, 177, 0.15); color: var(--cyan); font-weight: 700;
+    }
+    .badge.gold { background: rgba(234, 185, 76, 0.18); color: var(--gold); }
+    .badge.green { background: rgba(36, 220, 146, 0.18); color: var(--green); }
+    .badge.red { background: rgba(255, 85, 112, 0.18); color: var(--red); }
+
+    /* WISDOM HERO */
+    .wisdom-card {
+      background: var(--hero-bg); border: 1.5px solid var(--border);
+      border-radius: var(--radius); padding: 14px; margin-bottom: 12px;
+      display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: center;
+      backdrop-filter: blur(var(--card-blur));
+    }
+    @media (max-width: 480px) { .wisdom-card { grid-template-columns: 1fr; text-align: center; } }
+    .art-box {
+      width: 92px; height: 92px; margin: 0 auto; border-radius: 18px;
+      background: radial-gradient(circle, rgba(234, 185, 76, 0.2), rgba(5, 17, 14, 0.65));
+      border: 1.5px solid var(--border); display: flex; align-items: center; justify-content: center;
+    }
+    .art-box svg { width: 82px; height: 82px; }
+    .wisdom-quote { font-size: 0.95rem; font-weight: 800; margin: 5px 0; line-height: 1.62; }
+    .wisdom-tip {
+      background: rgba(54, 223, 177, 0.11); border-right: 3px solid var(--cyan);
+      border-radius: 9px; padding: 6px 9px; font-size: 0.76rem; text-align: right;
+    }
+
+    /* HERO DASHBOARD */
+    .hero {
+      background: var(--hero-bg); border: 1.5px solid var(--border);
+      border-radius: var(--radius); padding: 15px; margin-bottom: 12px;
+      backdrop-filter: blur(var(--card-blur));
+    }
+    .hero-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .hero-top h1 { font-size: 1.05rem; color: var(--gold); }
+    .hero-top p { font-size: 0.74rem; color: var(--muted); }
+    .clock-pill {
+      background: var(--bg2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 6px 11px; text-align: center;
+    }
+    .clock-pill b { display: block; font-size: 0.98rem; color: var(--cyan); unicode-bidi: isolate; }
+    .clock-pill span { font-size: 0.67rem; color: var(--muted); }
+
+    .hero-mid { display: grid; grid-template-columns: 94px 1fr; gap: 12px; align-items: center; margin-top: 11px; }
+    .ring-box { position: relative; width: 90px; height: 90px; margin: 0 auto; }
+    .ring-box svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .ring-bg { fill: none; stroke: rgba(128,128,128,0.18); stroke-width: 8; }
+    .ring-fg { fill: none; stroke: url(#ringGrad); stroke-width: 8; stroke-linecap: round; stroke-dasharray: 264; stroke-dashoffset: 264; transition: stroke-dashoffset 0.5s ease; }
+    .ring-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .ring-center b { font-size: 1.15rem; color: var(--green); line-height: 1; }
+    .ring-center span { font-size: 0.6rem; color: var(--muted); margin-top: 2px; }
+
+    .mini-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 7px; }
+    .mini-stat {
+      background: var(--bg2); border: 1px solid var(--border);
+      border-radius: 11px; padding: 6px 4px; text-align: center;
+    }
+    .mini-stat b { display: block; font-size: 0.88rem; }
+    .mini-stat span { font-size: 0.62rem; color: var(--muted); }
+
+    .pillars-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+    @media (max-width: 540px) { .pillars-grid { grid-template-columns: repeat(2, 1fr); } }
+    .pillar-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 11px; padding: 7px; }
+    .pillar-top { display: flex; justify-content: space-between; font-size: 0.69rem; font-weight: 800; margin-bottom: 4px; }
+
+    .week-strip { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; margin-top: 9px; }
+    .day-pill { background: var(--bg2); border: 1px solid var(--border); border-radius: 9px; padding: 4px 2px; text-align: center; font-size: 0.64rem; color: var(--muted); }
+    .day-pill b { display: block; font-size: 0.72rem; }
+    .day-pill.good { border-color: var(--green); color: var(--green); }
+    .day-pill.mid { border-color: var(--gold); color: var(--gold); }
+    .day-pill.today-ring { box-shadow: 0 0 0 1.5px var(--cyan); }
+
+    .prog-bar { height: 7px; background: rgba(128,128,128,0.16); border-radius: 99px; overflow: hidden; margin-top: 5px; }
+    .prog-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--cyan), var(--green), var(--gold)); border-radius: 99px; transition: width 0.4s ease; }
+
+    /* PRAYERS, WATER, NIGHT PRAYER, SADAQAH */
+    .prayer-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
+    .prayer-btn {
+      background: var(--bg2); border: 1px solid var(--border); color: var(--muted);
+      border-radius: 11px; padding: 8px 2px; text-align: center; cursor: pointer;
+      font-family: inherit; font-size: 0.74rem; font-weight: 800;
+    }
+    .prayer-btn span { display: block; font-size: 0.64rem; font-weight: 500; margin-top: 2px; unicode-bidi: isolate; }
+    .prayer-btn.done { background: rgba(36, 220, 146, 0.2); border-color: var(--green); color: var(--green); }
+
+    .water-row { display: flex; gap: 5px; flex-wrap: wrap; }
+    .cup-btn {
+      flex: 1; min-width: 32px; height: 34px; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--bg2);
+      color: var(--muted); font-size: 0.8rem; cursor: pointer; font-family: inherit;
+    }
+    .cup-btn.filled { background: rgba(54, 223, 177, 0.24); border-color: var(--cyan); color: var(--text); }
+
+    .split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 10px; }
+    @media (max-width: 620px) { .split-grid { grid-template-columns: 1fr; } }
+    .sub-box { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 10px; }
+    .rakah-grid, .sad-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 7px; }
+    .chip-btn {
+      background: var(--card); border: 1px solid var(--border); color: var(--muted);
+      border-radius: 9px; padding: 7px 3px; font-family: inherit; font-size: 0.71rem; font-weight: 700; cursor: pointer;
+    }
+    .chip-btn.done { background: rgba(234, 185, 76, 0.22); border-color: var(--gold); color: var(--gold); }
+    .chip-btn.sad { border-color: rgba(36, 220, 146, 0.35); color: var(--green); }
+
+    /* TASKS & CHECKLISTS */
+    .task-item {
+      background: var(--bg2); border: 1px solid var(--border);
+      border-right: 4px solid var(--cyan); border-radius: 14px;
+      padding: 11px; display: flex; gap: 10px; align-items: flex-start; margin-bottom: 8px;
+    }
+    .task-item.done { opacity: 0.56; border-right-color: var(--green); }
+    .task-item.done .t-title { text-decoration: line-through; color: var(--green); }
+    .chk-box {
+      width: 28px; height: 28px; min-width: 28px; border-radius: 9px;
+      border: 2px solid var(--gold); background: var(--card); color: transparent;
+      display: flex; align-items: center; justify-content: center; font-weight: 900; cursor: pointer;
+    }
+    .task-item.done .chk-box { background: var(--green); border-color: var(--green); color: #031a10; }
+    .t-title { font-size: 0.88rem; font-weight: 700; }
+    .t-sub { font-size: 0.74rem; color: var(--muted); margin-top: 2px; }
+    .t-tag { font-size: 0.7rem; color: var(--gold); margin-top: 4px; background: rgba(234,185,76,0.11); padding: 2px 7px; border-radius: 6px; display: inline-block; }
+
+    .check-row {
+      display: flex; align-items: flex-start; gap: 9px; padding: 9px 0;
+      border-bottom: 1px solid rgba(128,128,128,0.12); cursor: pointer;
+    }
+    .check-row:last-child { border-bottom: none; }
+    .check-row.done-row .row-txt { text-decoration: line-through; color: var(--green); opacity: 0.82; }
+    .mini-chk {
+      width: 22px; height: 22px; min-width: 22px; border-radius: 7px; border: 2px solid var(--gold);
+      display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 900; color: transparent;
+    }
+    .check-row.done-row .mini-chk { background: var(--green); border-color: var(--green); color: #031a10; }
+    .row-txt { font-size: 0.82rem; flex: 1; }
+    .row-sub { font-size: 0.72rem; color: var(--muted); display: block; margin-top: 2px; }
+
+    /* SUB TABS & NAHJ */
+    .sub-tabs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-bottom: 11px; }
+    @media (max-width: 580px) { .sub-tabs { grid-template-columns: repeat(2, 1fr); } .sub-tabs .sub-tab:first-child { grid-column: 1 / -1; } }
+    .sub-tab {
+      background: var(--bg2); border: 1px solid var(--border); color: var(--muted);
+      padding: 8px 4px; border-radius: 11px; font-family: inherit; font-size: 0.73rem; font-weight: 800; cursor: pointer;
+    }
+    .sub-tab.active { background: rgba(234, 185, 76, 0.2); border-color: var(--gold); color: var(--text); }
+    .sub-panel { display: none; }
+    .sub-panel.active { display: block; animation: fadeIn 0.18s ease; }
+
+    .chip-row { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 10px; }
+    .filter-chip {
+      background: var(--bg2); border: 1px solid var(--border); color: var(--muted);
+      padding: 5px 10px; border-radius: 99px; font-family: inherit; font-size: 0.72rem; font-weight: 700; cursor: pointer;
+    }
+    .filter-chip.active { background: rgba(234, 185, 76, 0.22); border-color: var(--gold); color: var(--text); }
+
+    .sc-card {
+      background: var(--bg2); border: 1px solid var(--border);
+      border-right: 4px solid var(--gold); border-radius: 14px; padding: 12px; margin-bottom: 10px;
+    }
+    .sc-title { font-size: 0.9rem; font-weight: 800; margin: 4px 0 7px; }
+    .sc-block { font-size: 0.78rem; padding: 7px 9px; border-radius: 9px; margin-top: 6px; line-height: 1.55; }
+    .sc-action { background: rgba(36, 220, 146, 0.1); border-right: 3px solid var(--green); }
+    .sc-script { background: rgba(234, 185, 76, 0.11); border-right: 3px solid var(--gold); }
+    .sc-source { background: rgba(54, 223, 177, 0.09); border-right: 3px solid var(--cyan); font-size: 0.74rem; }
+    .sc-avoid { background: rgba(255, 85, 112, 0.1); border-right: 3px solid var(--red); font-size: 0.74rem; }
+
+    .emblem-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    @media (max-width: 480px) { .emblem-grid { grid-template-columns: repeat(2, 1fr); } }
+    .emblem-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 10px 6px; text-align: center; cursor: pointer; }
+    .emblem-card svg { width: 56px; height: 56px; display: block; margin: 0 auto 4px; }
+
+    .sim-sit {
+      font-size: 0.9rem; font-weight: 800; background: var(--bg2);
+      border-right: 4px solid var(--gold); border-radius: 11px; padding: 11px; margin: 9px 0;
+    }
+    .sim-opt {
+      width: 100%; text-align: right; background: var(--bg2); border: 1.5px solid var(--border);
+      color: var(--text); padding: 10px 12px; border-radius: 12px; font-family: inherit;
+      font-size: 0.8rem; font-weight: 700; cursor: pointer; margin-bottom: 7px;
+    }
+    .sim-opt.best { background: rgba(36, 220, 146, 0.18); border-color: var(--green); }
+    .sim-opt.wrong { background: rgba(255, 85, 112, 0.18); border-color: var(--red); }
+    .sim-fb { margin-top: 8px; padding: 10px; border-radius: 11px; font-size: 0.79rem; display: none; }
+    .sim-fb.show { display: block; }
+
+    /* GRIDS FOR MEALS, MASTERCLASS, WALLETS */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+    @media (max-width: 580px) { .grid-2 { grid-template-columns: 1fr; } }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    @media (max-width: 580px) { .grid-3 { grid-template-columns: 1fr; } }
+    .box-tile { background: var(--bg2); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: 13px; padding: 11px; }
+    .box-tile b { color: var(--gold); font-size: 0.83rem; display: block; margin-bottom: 4px; }
+    .box-tile p { font-size: 0.75rem; }
+
+    /* WALLET LEDGER */
+    .tx-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px; }
+    .tx-tab { background: var(--bg2); border: 1px solid var(--border); color: var(--muted); padding: 8px 4px; border-radius: 10px; font-family: inherit; font-size: 0.77rem; font-weight: 800; cursor: pointer; }
+    .tx-tab.sel-in { background: rgba(36, 220, 146, 0.2); border-color: var(--green); color: var(--green); }
+    .tx-tab.sel-out { background: rgba(255, 85, 112, 0.2); border-color: var(--red); color: var(--red); }
+    .tx-tab.sel-tr { background: rgba(54, 223, 177, 0.2); border-color: var(--cyan); color: var(--cyan); }
+    .table-wrap { width: 100%; overflow-x: auto; margin-top: 9px; border: 1px solid var(--border); border-radius: 12px; }
+    table.ledger { width: 100%; border-collapse: collapse; font-size: 0.77rem; min-width: 500px; }
+    table.ledger th { background: rgba(234,185,76,0.14); color: var(--gold); padding: 8px; text-align: right; border-bottom: 1px solid var(--border); }
+    table.ledger td { padding: 8px; border-bottom: 1px solid rgba(128,128,128,0.12); }
+
+    /* FEATURE TOGGLE SWITCHES */
+    .toggle-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 9px 0; border-bottom: 1px solid rgba(128,128,128,0.12);
+    }
+    .toggle-row:last-child { border-bottom: none; }
+    .toggle-info b { display: block; font-size: 0.83rem; }
+    .toggle-info span { font-size: 0.71rem; color: var(--muted); }
+    .switch { position: relative; display: inline-block; width: 46px; height: 26px; min-width: 46px; }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute; cursor: pointer; inset: 0; background: rgba(128,128,128,0.32);
+      border-radius: 99px; transition: 0.22s;
+    }
+    .slider:before {
+      position: absolute; content: ""; height: 20px; width: 20px; left: 3px; bottom: 3px;
+      background: #fff; border-radius: 50%; transition: 0.22s;
+    }
+    .switch input:checked + .slider { background: var(--green); }
+    .switch input:checked + .slider:before { transform: translateX(20px); }
+
+    /* THEME SWATCHES */
+    .swatch-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-top: 6px; }
+    @media (max-width: 480px) { .swatch-grid { grid-template-columns: repeat(2, 1fr); } }
+    .swatch-btn {
+      border: 1.5px solid var(--border); border-radius: 12px; padding: 9px 6px;
+      cursor: pointer; font-family: inherit; font-size: 0.74rem; font-weight: 800;
+      display: flex; align-items: center; gap: 6px; justify-content: center;
+      background: var(--bg2); color: var(--text);
+    }
+    .swatch-btn.active { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(234,185,76,0.28); }
+    .dot-swatch { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1px solid rgba(255,255,255,0.4); }
+
+    .accent-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 6px; }
+    .accent-dot { width: 28px; height: 28px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; }
+    .accent-dot.active { border-color: #fff; transform: scale(1.12); }
+
+    /* TIMER */
+    .timer-display { font-size: 2.9rem; font-weight: 900; text-align: center; color: var(--cyan); margin: 8px 0; direction: ltr; }
+
+    /* VIEWS & DYNAMIC BOTTOM NAV */
+    .view { display: none; }
+    .view.active { display: block; animation: fadeIn 0.2s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: var(--card); backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border);
+      display: flex; justify-content: space-around; align-items: center;
+      padding: 6px 3px calc(8px + env(safe-area-inset-bottom, 0px));
+      z-index: 120; overflow-x: auto;
+    }
+    .bottom-nav.hidden { display: none; }
+    .nav-btn {
+      flex: 1; min-width: 46px; background: none; border: none; color: var(--muted);
+      font-family: inherit; font-size: 0.63rem; font-weight: 800;
+      display: flex; flex-direction: column; align-items: center; gap: 2px;
+      cursor: pointer; padding: 5px 2px; border-radius: 10px;
+    }
+    .nav-btn .ico { font-size: 1.12rem; }
+    .nav-btn.active { color: var(--gold); background: rgba(234, 185, 76, 0.14); }
+
+    /* MODAL & TOAST */
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(3, 9, 7, 0.88);
+      display: none; align-items: center; justify-content: center; z-index: 420; padding: 16px;
+    }
+    .modal-overlay.show { display: flex; }
+    .modal-box {
+      background: var(--card); border: 2px solid var(--gold); border-radius: 20px;
+      padding: 18px; max-width: 440px; width: 100%; text-align: center; max-height: 88vh; overflow-y: auto;
+    }
+    .modal-box h2 { color: var(--gold); font-size: 1.08rem; margin-bottom: 8px; }
+    .modal-box p { font-size: 0.83rem; margin-bottom: 10px; }
+
+    .toast {
+      position: fixed; top: calc(14px + env(safe-area-inset-top, 0px)); left: 50%;
+      transform: translateX(-50%) translateY(-90px);
+      background: var(--bg2); border: 1.5px solid var(--gold); color: var(--text);
+      padding: 9px 16px; border-radius: 99px; font-size: 0.78rem; font-weight: 800;
+      z-index: 480; transition: transform 0.25s ease; max-width: 92vw;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+
+    @media print {
+      .mode-bar, .wisdom-card, .hero, .bottom-nav, .no-print, .view:not(#view-money) { display: none !important; }
+      #view-money { display: block !important; }
+      body { background: #fff !important; color: #000 !important; padding: 0 !important; }
+      .card { background: #fff !important; border: 1px solid #ccc !important; box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div id="customBgLayer"></div>
+  <div id="customBgDim"></div>
+  <canvas id="confettiCanvas"></canvas>
+  <div class="toast" id="toastBox">تم الحفظ</div>
+
+  <!-- ONBOARDING OVERLAY -->
+  <div class="fullscreen-overlay" id="onboardingOverlay">
+    <div class="onboard-card">
+      <h1>🕌 أهلاً بك في «ميثاق»</h1>
+      <p class="sub">خصص التطبيق لحياتك بدقيقة واحدة (تقدر تعدل كل شي وتطفي أو تشغّل أي ميزة لاحقاً):</p>
+      <div class="field-grp"><label>1. اسمك أو كنيتك</label><input type="text" id="obName" maxlength="30" placeholder="مثلاً: محمد / علي / أواب" /></div>
+      <div class="field-grp"><label>2. هدفك الكبير القادم</label><input type="text" id="obGoal" maxlength="60" placeholder="مثلاً: التخرج بامتياز / مشروع خاص / سفر ودراسة" /></div>
+      <div class="field-grp"><label>3. التاريخ المستهدف للإنجاز</label><input type="date" id="obDate" /></div>
+      <div class="input-row" style="margin-top:0;margin-bottom:10px;">
+        <div class="field-grp" style="margin:0;"><label>4. مدينتك (لمواقيت الصلاة)</label><select id="obCity"></select></div>
+        <div class="field-grp" style="margin:0;"><label>5. العملة للمحفظة</label>
+          <select id="obCurrency">
+            <option value="د.ع">د.ع (دينار عراقي)</option>
+            <option value="$">$ (دولار)</option>
+            <option value="ر.س">ر.س (ريال سعودي)</option>
+            <option value="د.ك">د.ك (دينار كويتي)</option>
+            <option value="ج.م">ج.م (جنيه مصري)</option>
+            <option value="€">€ (يورو)</option>
+          </select>
+        </div>
+      </div>
+      <div class="field-grp"><label>6. نمط يومك الأساسي</label>
+        <select id="obRole">
+          <option value="student">🎓 طالب جامعي / دراسة ومشروع</option>
+          <option value="worker">💼 موظف / عمل ودوام</option>
+          <option value="freelance">🚀 عمل حر / بناء مشروع خاص</option>
+        </select>
+      </div>
+      <button class="btn btn-gold" style="width:100%;padding:12px;margin-top:6px;" onclick="completeOnboarding()">✨ ابدأ ميثاقي الآن</button>
+    </div>
+  </div>
+
+  <!-- PIN LOCK OVERLAY -->
+  <div class="fullscreen-overlay" id="pinLockOverlay">
+    <div class="onboard-card" style="text-align:center;">
+      <h1>🔐 ميثاق محمي برمز PIN</h1>
+      <p class="sub">أدخل رمزك الشخصي للدخول:</p>
+      <input type="password" id="pinUnlockInput" inputmode="numeric" maxlength="6" placeholder="••••" style="text-align:center;font-size:1.4rem;letter-spacing:8px;margin-bottom:12px;" />
+      <button class="btn btn-gold" style="width:100%;padding:12px;" onclick="verifyPinUnlock()">🔓 فتح</button>
+      <button class="btn btn-ghost" style="width:100%;margin-top:8px;" onclick="switchShell('public');document.getElementById('pinLockOverlay').classList.remove('show');">الرجوع للواجهة الهادئة</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- OPTIONAL DUAL-MODE BAR -->
+    <div class="mode-bar" id="dualModeBar" style="display:none;">
+      <button class="mode-pill" id="btnModePublic" onclick="switchShell('public')">📱 الواجهة الهادئة</button>
+      <button class="mode-pill active-priv" id="btnModePrivate" onclick="requestPrivateShell()">🕌 ميثاقي الخاص</button>
+      <button class="hide-btn" onclick="switchShell('public')">👁️ إخفاء</button>
+    </div>
+
+    <!-- SHELL 1: PUBLIC CALM MODE -->
+    <div id="publicShell" class="shell">
+      <div class="calm-clock-card">
+        <div class="calm-time" id="calmClock">--:--</div>
+        <div class="calm-date" id="calmDate">...</div>
+        <div style="margin-top:10px;"><span class="badge gold">🕌 وَقَارٌ وَانْضِبَاط</span></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><span>📱 اختصاراتي الأساسية</span><span class="badge">واجهة خصوصية</span></div>
+        <div class="app-grid" id="calmAppsGrid"></div>
+      </div>
+    </div>
+
+    <!-- SHELL 2: MAIN APP -->
+    <div id="privateShell" class="shell active">
+      <!-- WIDGET: DAILY WISDOM -->
+      <div class="wisdom-card" id="wid-dailyWisdom">
+        <div class="art-box" id="wisdomSvgBox"></div>
+        <div>
+          <span class="badge gold" id="wisdomImam">الإمام علي (ع)</span>
+          <div class="wisdom-quote" id="wisdomQuote">...</div>
+          <div class="wisdom-tip" id="wisdomTip">...</div>
+          <div class="btn-row" style="margin-top:8px;">
+            <button class="btn btn-gold" style="padding:6px 10px;font-size:0.73rem;" onclick="nextWisdom()">✨ حكمة أخرى</button>
+            <button class="btn btn-ghost" style="padding:6px 10px;font-size:0.73rem;" onclick="pledgeWisdom()">✅ عاهدتُ نفسي</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- WIDGET: HERO DASHBOARD -->
+      <div class="hero" id="wid-heroDashboard">
+        <div class="hero-top">
+          <div>
+            <h1 id="heroTitle">🕌 ميثاق</h1>
+            <p id="heroSub">الهدف الكبير</p>
+          </div>
+          <div class="clock-pill">
+            <b id="liveClock">--:--</b>
+            <span id="liveDate">...</span>
+          </div>
+        </div>
+        <div class="hero-mid">
+          <div class="ring-box">
+            <svg viewBox="0 0 100 100">
+              <defs>
+                <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#36dfb1" />
+                  <stop offset="55%" stop-color="#24dc92" />
+                  <stop offset="100%" stop-color="#eab94c" />
+                </linearGradient>
+              </defs>
+              <circle class="ring-bg" cx="50" cy="50" r="42" />
+              <circle class="ring-fg" id="ringFg" cx="50" cy="50" r="42" />
+            </svg>
+            <div class="ring-center">
+              <b id="todayPct">0%</b>
+              <span id="todayCount">0 / 0</span>
+            </div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+              <span class="badge gold" id="rankBadge">🔰 طالبُ همّة</span>
+              <span style="font-size:0.72rem;color:var(--cyan);font-weight:700;" id="xpText">0 XP</span>
+            </div>
+            <div class="prog-bar"><div class="prog-fill" id="xpFill"></div></div>
+            <div class="mini-stats">
+              <div class="mini-stat"><b style="color:var(--gold);" id="daysLeftVal">---</b><span>يوم للهدف</span></div>
+              <div class="mini-stat"><b style="color:var(--cyan);" id="streakVal">0 🔥</b><span>سلسلة التزام</span></div>
+              <div class="mini-stat"><b style="color:var(--green);" id="pointsVal">0</b><span>نقاط الهيبة</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="week-strip" id="weekStrip"></div>
+        <div class="pillars-grid">
+          <div class="pillar-card"><div class="pillar-top"><span>🕌 القرب</span><b id="pilGod">0%</b></div><div class="prog-bar" style="height:5px;"><div class="prog-fill" id="pilGodBar"></div></div></div>
+          <div class="pillar-card"><div class="pillar-top"><span>👑 الهيبة</span><b id="pilHaiba">0%</b></div><div class="prog-bar" style="height:5px;"><div class="prog-fill" id="pilHaibaBar"></div></div></div>
+          <div class="pillar-card"><div class="pillar-top"><span>🧠 الحكمة</span><b id="pilWisdom">0%</b></div><div class="prog-bar" style="height:5px;"><div class="prog-fill" id="pilWisdomBar"></div></div></div>
+          <div class="pillar-card"><div class="pillar-top"><span>🚀 الإنجاز</span><b id="pilGoal">0%</b></div><div class="prog-bar" style="height:5px;"><div class="prog-fill" id="pilGoalBar"></div></div></div>
+        </div>
+      </div>
+
+      <!-- =====================================
+           VIEW 1: DAILY (يومي)
+           ===================================== -->
+      <div id="view-daily" class="view active">
+        <div class="card" id="dailySpiritualCard">
+          <div id="wid-prayers">
+            <div class="card-title"><span id="prayerCityTitle">🕌 الصلوات الخمس</span><span class="badge green" id="prayerCountBadge">0 / 5</span></div>
+            <div class="prayer-row" id="prayerRow"></div>
+          </div>
+          <div id="wid-water" style="margin-top:12px;">
+            <div class="card-title" style="margin-bottom:5px;"><span>💧 شرب الماء اليومي (8 أكواب)</span><span class="badge" id="waterBadge">0 / 8</span></div>
+            <div class="water-row" id="waterRow"></div>
+          </div>
+          <div class="split-grid" id="wid-nightSadRow">
+            <div class="sub-box" id="wid-nightPrayer">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <b style="font-size:0.82rem;color:var(--gold);">🌙 صلاة الليل</b>
+                <span class="badge gold" id="nightBadge">0 / 11</span>
+              </div>
+              <div class="rakah-grid" id="nightGrid"></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:7px;">
+                <span style="font-size:0.69rem;color:var(--muted);" id="nightMeta">الإجمالي: 0 ليلة</span>
+                <button class="btn btn-ghost" style="padding:3px 7px;font-size:0.68rem;" onclick="openNightGuide()">📖 الدليل</button>
+              </div>
+            </div>
+            <div class="sub-box" id="wid-sadaqah">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <b style="font-size:0.82rem;color:var(--green);">🤲 صدقة اليوم</b>
+                <span class="badge" id="sadBadge">لم تُسجّل</span>
+              </div>
+              <div class="sad-grid">
+                <button class="chip-btn sad" onclick="openCustomSadaqahModal()">💰 مالية</button>
+                <button class="chip-btn sad" onclick="logSadaqah(0, 'إطعام أو سقيا')">🍞 إطعام</button>
+                <button class="chip-btn sad" onclick="logSadaqah(0, 'صدقة معنوية وإحسان')">🤍 معنوية</button>
+              </div>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:7px;">
+                <span style="font-size:0.69rem;color:var(--muted);" id="sadMeta">أيام الصدقة: 0</span>
+                <button class="btn btn-ghost" style="padding:3px 7px;font-size:0.68rem;" onclick="openSadaqahGuide()">📖 الآداب</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- WAKE & SLEEP RITUALS -->
+        <div class="split-grid" id="wid-wakeSleep" style="margin-bottom:12px;">
+          <div class="card" style="margin:0;">
+            <div class="card-title"><span>🌅 سنن الاستيقاظ</span><span class="badge gold" id="wakeBadge">0 / 5</span></div>
+            <div id="wakeList"></div>
+          </div>
+          <div class="card" style="margin:0;">
+            <div class="card-title"><span>🌙 سنن النوم</span><span class="badge" id="sleepBadge">0 / 5</span></div>
+            <div id="sleepList"></div>
+          </div>
+        </div>
+
+        <!-- DAILY TASKS -->
+        <div class="card">
+          <div class="card-title">
+            <span>📋 جدول ومهام اليوم</span>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn btn-ghost" style="padding:5px 9px;font-size:0.72rem;" id="hideDoneBtn" onclick="toggleHideDone()">👁️ إخفاء المنجز</button>
+              <button class="btn btn-red" style="padding:5px 9px;font-size:0.72rem;" onclick="eveningCheck()">⚖️ محاسبة النفس</button>
+            </div>
+          </div>
+          <div id="taskList"></div>
+          <div class="input-row">
+            <input type="text" id="newTaskTitle" maxlength="75" placeholder="أضف مهمة جديدة ليومك..." style="flex:2;" />
+            <input type="text" id="newTaskTime" maxlength="15" placeholder="الوقت (مثلاً 8:00 م)" />
+            <button class="btn btn-cyan" onclick="addUserTask()">+ إضافة</button>
+          </div>
+        </div>
+
+        <!-- DAILY WINS -->
+        <div class="card" id="wid-wins">
+          <div class="card-title"><span>🏆 سجل انتصاراتك اليومية</span><span class="badge gold">+15 XP</span></div>
+          <div class="input-row" style="margin-top:0;">
+            <input type="text" id="winInput" maxlength="120" placeholder="موقف حفظت بيه وقارك أو إنجاز فخور بيه اليوم؟" />
+            <button class="btn btn-gold" onclick="addWin()">حفظ</button>
+          </div>
+          <div id="winsList" style="margin-top:8px;"></div>
+        </div>
+      </div>
+
+      <!-- =====================================
+           VIEW 2: HAIBA STUDIO (استوديو الهيبة)
+           ===================================== -->
+      <div id="view-haiba" class="view">
+        <div class="card" style="border-color:var(--gold);background:var(--hero-bg);">
+          <div class="card-title"><span>🎯 تحدي الهيبة والكاريزما اليومي</span><span class="badge gold">+25 XP</span></div>
+          <div class="sim-sit" id="questText">...</div>
+          <div class="btn-row">
+            <button class="btn btn-green" id="questDoneBtn" onclick="completeQuest()">✅ طبّقتُ التحدي اليوم</button>
+            <button class="btn btn-ghost" onclick="nextQuest()">🔄 تحدي آخر</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title"><span>👑 عادات الوقار اليومية</span><span class="badge green" id="haibaCountBadge">0 / 8</span></div>
+          <div class="prog-bar" style="margin-bottom:8px;"><div class="prog-fill" id="haibaBar"></div></div>
+          <div id="haibaList"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title"><span>✨ 6 أركان عملية للغة الجسد والكاريزما</span><span class="badge">مرجع يومي</span></div>
+          <div class="grid-2" id="masterclassGrid"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title"><span>📜 دروس وعِبر ومواعظ من نهج آل البيت (ع)</span><span class="badge gold" id="mawaizBadge">0 موعظة</span></div>
+          <div class="chip-row" id="mawaizChips">
+            <button class="filter-chip active" onclick="setMawaizCat('all', this)">الكل</button>
+            <button class="filter-chip" onclick="setMawaizCat('closeness', this)">🕌 القرب</button>
+            <button class="filter-chip" onclick="setMawaizCat('haiba', this)">👑 الهيبة</button>
+            <button class="filter-chip" onclick="setMawaizCat('wisdom', this)">🧠 الحكمة</button>
+            <button class="filter-chip" onclick="setMawaizCat('wealth', this)">💰 المال والرزق</button>
+            <button class="filter-chip" onclick="setMawaizCat('patience', this)">🛡️ الصبر</button>
+          </div>
+          <div id="mawaizList"></div>
+        </div>
+      </div>
+
+      <!-- =====================================
+           VIEW 3: NAHJ (على نهجهم)
+           ===================================== -->
+      <div id="view-nahj" class="view">
+        <div class="card" style="border-color:rgba(255,85,112,0.5);">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div>
+              <b style="color:var(--red);font-size:0.88rem;display:block;">⚡ متوتر أو صار موقف مفاجئ الآن؟</b>
+              <span style="font-size:0.74rem;color:var(--muted);">افتح بروتوكول الهدوء الفوري (30 ثانية) قبل أن تنطق بكلمة.</span>
+            </div>
+            <button class="btn btn-red" onclick="openSosModal()">🕊️ هدّيني الآن</button>
+          </div>
+        </div>
+
+        <div class="sub-tabs">
+          <button class="sub-tab active" id="st-sirah" onclick="switchNahjTab('sirah')">🕌 كيف تصرفوا (ع)؟</button>
+          <button class="sub-tab" id="st-enc" onclick="switchNahjTab('enc')">📚 موسوعة المواقف</button>
+          <button class="sub-tab" id="st-sim" onclick="switchNahjTab('sim')">🎯 محاكي الهيبة</button>
+          <button class="sub-tab" id="st-adv" onclick="switchNahjTab('adv')">🧭 مستشار فوري</button>
+          <button class="sub-tab" id="st-sym" onclick="switchNahjTab('sym')">✨ الرموز والأصول</button>
+        </div>
+
+        <!-- SUB 1: SIRAH MATCHER -->
+        <div id="np-sirah" class="sub-panel active">
+          <div class="card">
+            <div class="card-title"><span>🕌 كيف تصرف النبي وآل البيت (ع) بموقف مقارب لموقفك؟</span><span class="badge gold" id="sirahBadge">0 موقف</span></div>
+            <textarea id="sirahInput" rows="2" placeholder="اكتب موقفك الآن... مثلاً: شخص استفزني، ظلموني، تعبان ومالي خلك، خلاف مع أهلي، غيبة، توتر..." oninput="renderSirah()"></textarea>
+            <div class="chip-row" id="sirahChips">
+              <button class="filter-chip active" onclick="setSirahCat('all', this)">الكل</button>
+              <button class="filter-chip" onclick="setSirahCat('insult', this)">🔥 إهانة واستفزاز</button>
+              <button class="filter-chip" onclick="setSirahCat('dignity', this)">👑 هيبة ومجلس</button>
+              <button class="filter-chip" onclick="setSirahCat('principles', this)">⚖️ ظلم ومبدأ</button>
+              <button class="filter-chip" onclick="setSirahCat('finance', this)">💰 رزق وكرم</button>
+              <button class="filter-chip" onclick="setSirahCat('stress', this)">😰 خوف وتعب</button>
+              <button class="filter-chip" onclick="setSirahCat('family', this)">🏠 أهل وبرّ</button>
+            </div>
+            <div id="sirahBox"></div>
+          </div>
+        </div>
+
+        <!-- SUB 2: SCENARIOS ENCYCLOPEDIA -->
+        <div id="np-enc" class="sub-panel">
+          <div class="card">
+            <div class="card-title"><span>📚 موسوعة المواقف العملية</span><span class="badge" id="scCountBadge">0 موقف</span></div>
+            <input type="text" id="scSearch" placeholder="ابحث: هيبة، صمت، حدود، غضب، دين، مقابلة، غيبة، أهل..." oninput="renderScenarios()" />
+            <div class="chip-row" id="scChips">
+              <button class="filter-chip active" onclick="setScCat('all', this)">الكل</button>
+              <button class="filter-chip" onclick="setScCat('presence', this)">👑 الهيبة</button>
+              <button class="filter-chip" onclick="setScCat('leadership', this)">⚖️ القيادة</button>
+              <button class="filter-chip" onclick="setScCat('stress', this)">⚡ الاستفزاز</button>
+              <button class="filter-chip" onclick="setScCat('boundaries', this)">🛡️ الحدود</button>
+              <button class="filter-chip" onclick="setScCat('work', this)">💼 العمل والدراسة</button>
+              <button class="filter-chip" onclick="setScCat('money', this)">💰 المال</button>
+              <button class="filter-chip" onclick="setScCat('family', this)">🏠 الأهل والمجالس</button>
+              <button class="filter-chip" onclick="setScCat('fav', this)">⭐ محفوظاتي</button>
+            </div>
+            <div id="scenariosBox"></div>
+          </div>
+        </div>
+
+        <!-- SUB 3: SIMULATOR -->
+        <div id="np-sim" class="sub-panel">
+          <div class="card">
+            <div class="card-title"><span>🎯 محاكي الهيبة والحكمة تحت الضغط</span><span class="badge gold" id="simScoreBadge">0 / 0</span></div>
+            <div id="simBox"></div>
+            <div class="btn-row" style="justify-content:space-between;">
+              <button class="btn btn-ghost" onclick="stepSim(-1)">➡️ السابق</button>
+              <button class="btn btn-gold" onclick="stepSim(1)">التالي ⬅️</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB 4: INSTANT ADVISOR + PERSONAL CASES -->
+        <div id="np-adv" class="sub-panel">
+          <div class="card">
+            <div class="card-title"><span>🧭 مستشار «على نهجهم» الفوري أوفلاين</span><span class="badge">ذكي</span></div>
+            <div class="grid-2">
+              <div class="field-grp"><label>1. مع مَن الموقف؟</label>
+                <select id="advPerson" onchange="buildInstantAdvice()">
+                  <option value="colleague">💼 زميل عمل أو دراسة</option>
+                  <option value="authority">👨‍🏫 أستاذ أو مدير</option>
+                  <option value="opposite">🛡️ تعامل مع الجنس الآخر (حدود رسمية)</option>
+                  <option value="stranger">🚗 شخص غريب / بالشارع</option>
+                  <option value="friend">🤝 صديق مقرّب</option>
+                  <option value="family">🏠 الأهل أو الأقارب</option>
+                  <option value="merchant">💰 بائع / فني / شريك مالي</option>
+                  <option value="toxic">🐍 شخص حسود أو متطفّل</option>
+                </select>
+              </div>
+              <div class="field-grp"><label>2. نوع الموقف؟</label>
+                <select id="advEvent" onchange="buildInstantAdvice()">
+                  <option value="provocation">🔥 استفزاز أو تقليل أو إهانة</option>
+                  <option value="boundary">🛑 طلب غير مناسب أو تجاوز حدود</option>
+                  <option value="money">💵 خلاف مالي أو طلب دَين</option>
+                  <option value="gossip">🗣️ غيبة أو فضول شخصي</option>
+                  <option value="panic">⚡ ارتباك أو خطأ مفاجئ</option>
+                  <option value="negotiation">🤝 تفاوض وإقناع بحقك</option>
+                </select>
+              </div>
+              <div class="field-grp"><label>3. شعورك الآن؟</label>
+                <select id="advMood" onchange="buildInstantAdvice()">
+                  <option value="angry">😠 غاضب ومستفز</option>
+                  <option value="anxious">😰 متوتر ومرتبك</option>
+                  <option value="shy">😳 محرج ومستحي أقول لا</option>
+                  <option value="tired">😩 تعبان ومستعجل</option>
+                </select>
+              </div>
+              <div class="field-grp"><label>4. هدفك؟</label>
+                <select id="advGoal" onchange="buildInstantAdvice()">
+                  <option value="boundaries">🛡️ حفظ الهيبة ورسم حدود</option>
+                  <option value="calm">🕊️ تهدئة وحل ودي راقٍ</option>
+                  <option value="no">✋ رفض مهذب بلا خسارة</option>
+                  <option value="fix">🤝 اعتذار راقٍ أو إصلاح</option>
+                </select>
+              </div>
+            </div>
+            <div id="advOutput" style="margin-top:10px;"></div>
+          </div>
+          <div class="card">
+            <div class="card-title"><span>📝 سجل مواقفي الخاصة ودروسي</span></div>
+            <div class="input-row" style="margin-top:0;">
+              <input type="text" id="myCaseTitle" placeholder="الموقف اللي صار وياك..." />
+              <input type="text" id="myCaseLesson" placeholder="الدرس أو التصرف الصح..." />
+              <button class="btn btn-gold" onclick="addMyCase()">+ حفظ</button>
+            </div>
+            <div id="myCasesBox" style="margin-top:8px;"></div>
+          </div>
+        </div>
+
+        <!-- SUB 5: SYMBOLS & RULES -->
+        <div id="np-sym" class="sub-panel">
+          <div class="card">
+            <div class="card-title"><span>🕌 رموز آل البيت النورانية (اضغط لعرض الحكمة)</span></div>
+            <div class="emblem-grid" id="emblemGallery"></div>
+          </div>
+          <div class="card">
+            <div class="card-title"><span>🤝 قواعد الذكاء الاجتماعي والمالي</span></div>
+            <div class="grid-2" id="coreRulesGrid"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =====================================
+           VIEW 4: FITNESS & MEALS (التمرين والوجبات)
+           ===================================== -->
+      <div id="view-fitness" class="view">
+        <div class="card">
+          <div class="card-title">
+            <span>🍽️ مقترح وجبات يومية اقتصادية وعالية البروتين</span>
+            <button class="btn btn-gold" style="padding:5px 10px;font-size:0.72rem;" onclick="shuffleMeals()">🔄 منيو آخر</button>
+          </div>
+          <div class="grid-2" id="mealsGrid"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title"><span>🏋️ خطة التمرين واستقامة القامة الأسبوعية</span><span class="badge">تتصفّر أسبوعياً</span></div>
+          <div id="workoutList"></div>
+        </div>
+      </div>
+
+      <!-- =====================================
+           VIEW 5: ZIYARAT & SPIRITUALITY (الروحانيات)
+           ===================================== -->
+      <div id="view-ziyarat" class="view">
+        <div class="card">
+          <div class="card-title"><span>🌙 إحصائياتك الروحانية</span></div>
+          <div class="mini-stats">
+            <div class="mini-stat"><b style="color:var(--gold);" id="zNightStat">0 ليلة</b><span>🌙 صلاة الليل</span></div>
+            <div class="mini-stat"><b style="color:var(--cyan);" id="zSadDaysStat">0 يوم</b><span>🤲 أيام الصدقة</span></div>
+            <div class="mini-stat"><b style="color:var(--green);" id="zSadTotalStat">0</b><span>💚 مجموع الصدقات</span></div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-gold" onclick="openNightGuide()">📖 دليل صلاة الليل</button>
+            <button class="btn btn-green" onclick="openSadaqahGuide()">📖 آداب الصدقة</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title"><span>🕌 الأوراد والأعمال اليومية</span></div>
+          <div id="ziyaratDailyList"></div>
+        </div>
+        <div class="card">
+          <div class="card-title"><span>🌙 جدول الزيارات والمجالس (قابل للتعديل)</span></div>
+          <div id="ziyaratTripsList"></div>
+          <div class="input-row">
+            <input type="text" id="newZiyaraInp" placeholder="أضف زيارة أو مسجد أو عادة روحانية..." />
+            <button class="btn btn-gold" onclick="addZiyaraTrip()">+ إضافة</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- =====================================
+           VIEW 6: ROADMAP (خارطة الطريق)
+           ===================================== -->
+      <div id="view-roadmap" class="view">
+        <div class="card">
+          <div class="card-title"><span id="roadmapHeading">🗺️ خارطة الطريق نحو هدفك</span><span class="badge gold" id="roadmapPctBadge">0%</span></div>
+          <div class="prog-bar" style="margin-bottom:10px;"><div class="prog-fill" id="roadmapBar"></div></div>
+          <div id="roadmapList"></div>
+          <div class="input-row">
+            <input type="text" id="newMilestoneInp" placeholder="أضف مرحلة جديدة نحو هدفك..." />
+            <button class="btn btn-cyan" onclick="addMilestone()">+ إضافة مرحلة</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title"><span>🔒 ميثاقي وقواعدي الذاتية</span></div>
+          <div id="charterList"></div>
+          <div class="input-row">
+            <input type="text" id="newCharterInp" placeholder="أضف قاعدة التزام شخصية..." />
+            <button class="btn btn-gold" onclick="addCharterRule()">+ إضافة</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- =====================================
+           VIEW 7: ACCOUNTING WALLET (المحفظة)
+           ===================================== -->
+      <div id="view-money" class="view">
+        <div class="card">
+          <div class="card-title"><span>💼 محافظك وأرصدتك</span><span class="badge gold" id="totalWealthBadge">0</span></div>
+          <div class="grid-3">
+            <div class="box-tile"><b>🎯 صندوق الهدف</b><p style="font-size:1.05rem;font-weight:900;color:var(--gold);" id="balGoal">0</p></div>
+            <div class="box-tile" style="border-top-color:var(--cyan);"><b>🛡️ صندوق الطوارئ</b><p style="font-size:1.05rem;font-weight:900;color:var(--cyan);" id="balEmerg">0</p></div>
+            <div class="box-tile" style="border-top-color:var(--green);"><b>💵 المصروف اليومي</b><p style="font-size:1.05rem;font-weight:900;color:var(--green);" id="balPocket">0</p></div>
+          </div>
+          <div class="mini-stats" style="margin-top:10px;">
+            <div class="mini-stat"><b style="color:var(--green);" id="sumIn">0</b><span>🟢 الوارد</span></div>
+            <div class="mini-stat"><b style="color:var(--red);" id="sumOut">0</b><span>🔴 الصادر</span></div>
+            <div class="mini-stat"><b style="color:var(--gold);" id="sumNet">0</b><span>⚖️ الصافي</span></div>
+          </div>
+          <div id="expenseBars" style="margin-top:9px;"></div>
+        </div>
+
+        <div class="card no-print">
+          <div class="card-title"><span>➕ تسجيل حركة مالية</span></div>
+          <div class="tx-tabs">
+            <button class="tx-tab sel-in" id="txBtnIn" onclick="setTxType('in')">🟢 وارد</button>
+            <button class="tx-tab" id="txBtnOut" onclick="setTxType('out')">🔴 صادر</button>
+            <button class="tx-tab" id="txBtnTr" onclick="setTxType('transfer')">🔄 تحويل</button>
+          </div>
+          <div class="input-row">
+            <select id="txAcc">
+              <option value="goal">🎯 صندوق الهدف</option>
+              <option value="emerg">🛡️ صندوق الطوارئ</option>
+              <option value="pocket">💵 المصروف اليومي</option>
+            </select>
+            <select id="txToAcc" style="display:none;">
+              <option value="emerg">إلى: 🛡️ الطوارئ</option>
+              <option value="goal">إلى: 🎯 صندوق الهدف</option>
+              <option value="pocket">إلى: 💵 المصروف</option>
+            </select>
+            <select id="txCat">
+              <option value="دخل / راتب">💼 دخل / راتب</option>
+              <option value="عمل إضافي">🚀 عمل إضافي</option>
+              <option value="مواصلات / وقود">🚗 مواصلات / وقود</option>
+              <option value="طعام">🍽️ طعام</option>
+              <option value="دراسة / تطوير">🎓 دراسة / تطوير</option>
+              <option value="صدقة">🤲 صدقة</option>
+              <option value="فواتير والتزامات">🧾 فواتير والتزامات</option>
+              <option value="شخصي">🛍️ شخصي</option>
+              <option value="تحويل">🔄 تحويل</option>
+            </select>
+          </div>
+          <div class="input-row">
+            <input type="number" id="txAmount" step="any" placeholder="المبلغ بالضبط..." />
+            <input type="date" id="txDate" />
+          </div>
+          <div class="input-row">
+            <input type="text" id="txNote" maxlength="80" placeholder="البيان / التفاصيل..." />
+            <button class="btn btn-gold" onclick="addTransaction()">✅ توثيق</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">
+            <span>📑 السجل المحاسبي</span>
+            <div class="no-print" style="display:flex;gap:6px;">
+              <button class="btn btn-green" style="padding:5px 9px;font-size:0.72rem;" onclick="exportCSV()">📊 Excel/CSV</button>
+              <button class="btn btn-cyan" style="padding:5px 9px;font-size:0.72rem;" onclick="window.print()">🖨️ PDF</button>
+            </div>
+          </div>
+          <div class="input-row no-print" style="margin-top:0;">
+            <input type="text" id="txSearch" placeholder="🔍 ابحث بالبيان أو التصنيف..." oninput="renderWallet()" />
+            <select id="txFilterType" onchange="renderWallet()">
+              <option value="all">الكل</option>
+              <option value="in">🟢 الوارد</option>
+              <option value="out">🔴 الصادر</option>
+              <option value="transfer">🔄 التحويلات</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table class="ledger">
+              <thead><tr><th>التاريخ</th><th>المحفظة</th><th>التصنيف</th><th>البيان</th><th>المبلغ</th><th class="no-print">حذف</th></tr></thead>
+              <tbody id="ledgerBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- =====================================
+           VIEW 8: TOOLS, CUSTOMIZATION & FEATURE TOGGLES
+           ===================================== -->
+      <div id="view-settings" class="view">
+        <!-- FOCUS TIMER -->
+        <div class="card">
+          <div class="card-title"><span>⏱️ مؤقت التركيز العميق (يعمل بدقة بالخلفية)</span><span class="badge gold">+25 XP</span></div>
+          <div class="timer-display" id="timerDisplay">25:00</div>
+          <div class="btn-row" style="justify-content:center;">
+            <button class="btn btn-ghost" onclick="setTimer(25)">25 د</button>
+            <button class="btn btn-ghost" onclick="setTimer(50)">50 د</button>
+            <button class="btn btn-ghost" onclick="setTimer(40)">قيلولة 40 د</button>
+          </div>
+          <div class="btn-row" style="justify-content:center;">
+            <button class="btn btn-green" id="timerBtn" onclick="toggleTimer()">▶️ ابدأ الجلسة</button>
+            <button class="btn btn-red" onclick="resetTimer()">🔄 تصفير</button>
+          </div>
+        </div>
+
+        <!-- APPEARANCE, THEME & BACKGROUND STUDIO -->
+        <div class="card">
+          <div class="card-title"><span>🎨 استوديو التخصيص: الثيم، الشكل والخلفية</span><button class="btn btn-ghost" style="padding:4px 9px;font-size:0.7rem;" onclick="resetAppearance()">🔄 الافتراضي</button></div>
+
+          <div class="field-grp">
+            <label>1. اختيار الثيم اللوني (8 ثيمات)</label>
+            <div class="swatch-grid" id="themeGrid"></div>
+          </div>
+
+          <div class="field-grp">
+            <label>2. اللون التمييزي المخصص (Accent Color)</label>
+            <div class="accent-row" id="accentRow"></div>
+          </div>
+
+          <div class="field-grp">
+            <label>3. نمط الخلفية (Background Pattern)</label>
+            <div class="chip-row" id="patternChips" style="margin:4px 0;">
+              <button class="filter-chip" data-pat="arabesque" onclick="setPattern('arabesque')">🕌 زخرفة إسلامية</button>
+              <button class="filter-chip" data-pat="dots" onclick="setPattern('dots')">✨ نقاط ناعمة</button>
+              <button class="filter-chip" data-pat="grid" onclick="setPattern('grid')">📐 شبكة هندسية</button>
+              <button class="filter-chip" data-pat="clean" onclick="setPattern('clean')">🎨 تدرج صافي</button>
+            </div>
+          </div>
+
+          <div class="field-grp">
+            <label>4. صورة خلفية مخصصة من جهازك</label>
+            <div class="btn-row" style="margin-top:4px;">
+              <label class="btn btn-cyan" style="display:inline-block;">🖼️ اختيار صورة خلفية<input type="file" id="bgFileInput" accept="image/*" style="display:none;" onchange="handleBgUpload(this)" /></label>
+              <button class="btn btn-red" id="removeBgBtn" style="display:none;" onclick="removeCustomBg()">🗑️ إزالة الصورة</button>
+            </div>
+            <div id="bgDimWrap" style="margin-top:8px;display:none;">
+              <label>تعتيم الخلفية لوضوح النص (<span id="bgDimLbl">65%</span>)</label>
+              <input type="range" id="bgDimRange" min="20" max="90" value="65" oninput="setBgDim(this.value)" />
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field-grp">
+              <label>5. نمط البطاقات</label>
+              <select id="cardStyleSel" onchange="setCardStyle(this.value)">
+                <option value="default">متوازن (شبه شفاف)</option>
+                <option value="glass">زجاجي شفاف (Glass)</option>
+                <option value="solid">صلب أنيق (Solid)</option>
+                <option value="outlined">إطار ذهبي بارز</option>
+              </select>
+            </div>
+            <div class="field-grp">
+              <label>6. نوع الخط</label>
+              <select id="fontFamSel" onchange="setFontFamily(this.value)">
+                <option value="system">خط النظام الحديث</option>
+                <option value="naskh">خط عربي تقليدي (نسخ/أميري)</option>
+                <option value="tahoma">خط واضح ومضغوط (Tahoma)</option>
+                <option value="serif">خط أدبي كلاسيكي</option>
+              </select>
+            </div>
+            <div class="field-grp">
+              <label>7. حجم الخط (<span id="fontSizeLbl">15px</span>)</label>
+              <input type="range" id="fontSizeRange" min="13" max="19" step="1" value="15" oninput="setFontSize(this.value)" />
+            </div>
+            <div class="field-grp">
+              <label>8. استدارة الحواف (<span id="radiusLbl">18px</span>)</label>
+              <input type="range" id="radiusRange" min="6" max="26" step="2" value="18" oninput="setRadius(this.value)" />
+            </div>
+          </div>
+
+          <div class="toggle-row" style="border-top:1px solid rgba(128,128,128,0.12);margin-top:6px;">
+            <div class="toggle-info"><b>📐 الوضع المضغوط (Compact)</b><span>يعرض محتوى أكثر في الشاشة الواحدة بمسافات أقل</span></div>
+            <label class="switch"><input type="checkbox" id="compactChk" onchange="setCompact(this.checked)" /><span class="slider"></span></label>
+          </div>
+        </div>
+
+        <!-- FEATURE TOGGLES MANAGER -->
+        <div class="card">
+          <div class="card-title"><span>🎛️ إدارة الميزات (تشغيل / إطفاء أي قسم أو بطاقة)</span><span class="badge green">تخصيص كامل</span></div>
+          <p style="font-size:0.74rem;color:var(--muted);margin-bottom:8px;">أطفئ أي ميزة لا تحتاجها الآن لتبقى واجهتك نظيفة وهادئة (بياناتك محفوظة ولا تُحذف عند الإطفاء):</p>
+
+          <b style="font-size:0.78rem;color:var(--cyan);display:block;margin:8px 0 4px;">الأقسام الرئيسية (شريط التنقل السفلي):</b>
+          <div id="tabTogglesList"></div>
+
+          <b style="font-size:0.78rem;color:var(--cyan);display:block;margin:12px 0 4px;">بطاقات وعناصر الواجهة اليومية:</b>
+          <div id="widgetTogglesList"></div>
+        </div>
+
+        <!-- PROFILE, SECURITY & BACKUP -->
+        <div class="card">
+          <div class="card-title"><span>👤 الملف الشخصي، الأمان والنسخ الاحتياطي</span></div>
+          <div class="btn-row">
+            <button class="btn btn-gold" onclick="reopenOnboarding()">✏️ تعديل الاسم والهدف والمدينة</button>
+            <button class="btn btn-cyan" onclick="testNativeNotif()">🔔 اختبار الإشعار</button>
+            <button class="btn btn-ghost" id="pinBtn" onclick="openPinModal()">🔑 قفل PIN</button>
+            <button class="btn btn-green" onclick="exportBackup()">📋 نسخ احتياطي</button>
+            <button class="btn btn-ghost" onclick="openRestoreModal()">📥 استعادة نسخة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DYNAMIC BOTTOM NAVIGATION -->
+  <nav class="bottom-nav" id="bottomNav"></nav>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="appModal">
+    <div class="modal-box">
+      <h2 id="mTitle">تنبيه</h2>
+      <p id="mMsg">...</p>
+      <div id="mExtra"></div>
+      <div class="btn-row" id="mBtns" style="justify-content:center;margin-top:12px;"></div>
+    </div>
+  </div>
+
+  <script>
+    // =====================================================
+    // 1. CITIES & OFFLINE ASTRONOMICAL PRAYER CALCULATOR
+    // =====================================================
+    const CITIES = [
+      { id: "baghdad", name: "بغداد، العراق", lat: 33.3152, lng: 44.3661, tz: 3 },
+      { id: "najaf",   name: "النجف الأشرف، العراق", lat: 32.0000, lng: 44.3360, tz: 3 },
+      { id: "karbala", name: "كربلاء المقدسة، العراق", lat: 32.6160, lng: 44.0249, tz: 3 },
+      { id: "basra",   name: "البصرة، العراق", lat: 30.5085, lng: 47.7804, tz: 3 },
+      { id: "mosul",   name: "الموصل، العراق", lat: 36.3489, lng: 43.1577, tz: 3 },
+      { id: "erbil",   name: "أربيل، العراق", lat: 36.1911, lng: 44.0092, tz: 3 },
+      { id: "riyadh",  name: "الرياض، السعودية", lat: 24.7136, lng: 46.6753, tz: 3 },
+      { id: "qatif",   name: "القطيف / الدمام، السعودية", lat: 26.5196, lng: 50.0115, tz: 3 },
+      { id: "kuwait",  name: "الكويت", lat: 29.3759, lng: 47.9774, tz: 3 },
+      { id: "manama",  name: "المنامة، البحرين", lat: 26.2285, lng: 50.5860, tz: 3 },
+      { id: "muscat",  name: "مسقط، عُمان", lat: 23.5880, lng: 58.3829, tz: 4 },
+      { id: "dubai",   name: "دبي، الإمارات", lat: 25.2048, lng: 55.2708, tz: 4 },
+      { id: "beirut",  name: "بيروت، لبنان", lat: 33.8938, lng: 35.5018, tz: 2 },
+      { id: "amman",   name: "عمّان، الأردن", lat: 31.9454, lng: 35.9284, tz: 3 },
+      { id: "cairo",   name: "القاهرة، مصر", lat: 30.0444, lng: 31.2357, tz: 2 },
+      { id: "london",  name: "لندن، بريطانيا", lat: 51.5072, lng: -0.1276, tz: 0 },
+      { id: "berlin",  name: "برلين، ألمانيا", lat: 52.5200, lng: 13.4050, tz: 1 },
+      { id: "rome",    name: "روما، إيطاليا", lat: 41.9028, lng: 12.4964, tz: 1 }
+    ];
+
+    function calcPrayerTimes(dateObj, city) {
+      const dtr = Math.PI / 180, rtd = 180 / Math.PI;
+      const fixA = a => a - 360 * Math.floor(a / 360);
+      let y = dateObj.getFullYear(), m = dateObj.getMonth() + 1, day = dateObj.getDate();
+      if (m <= 2) { y -= 1; m += 12; }
+      const A = Math.floor(y / 100), B = 2 - A + Math.floor(A / 4);
+      const jd = Math.floor(365.25 * (y + 4716)) + Math.floor(30.6001 * (m + 1)) + day + B - 1524.5;
+      const D = jd - 2451545.0 + (12 - city.lng / 15) / 24;
+      const g = fixA(357.529 + 0.98560028 * D);
+      const q = fixA(280.459 + 0.98564736 * D);
+      const L = fixA(q + 1.915 * Math.sin(g * dtr) + 0.020 * Math.sin(2 * g * dtr));
+      const e = 23.439 - 0.00000036 * D;
+      let ra = fixA(Math.atan2(Math.cos(e * dtr) * Math.sin(L * dtr), Math.cos(L * dtr)) * rtd) / 15;
+      let eqt = (q / 15) - ra;
+      if (eqt > 12) eqt -= 24;
+      if (eqt < -12) eqt += 24;
+      const decl = Math.asin(Math.sin(e * dtr) * Math.sin(L * dtr)) * rtd;
+      const noon = 12 + city.tz - (city.lng / 15) - eqt;
+      const ha = (alt) => {
+        const c = (Math.sin(alt * dtr) - Math.sin(city.lat * dtr) * Math.sin(decl * dtr)) / (Math.cos(city.lat * dtr) * Math.cos(decl * dtr));
+        return Math.acos(Math.max(-1, Math.min(1, c))) * rtd / 15;
+      };
+      const asrAlt = Math.atan(1 / (1 + Math.tan(Math.abs(city.lat - decl) * dtr))) * rtd;
+      const to12h = (hr) => {
+        let tot = Math.round(((hr % 24) + 24) % 24 * 60);
+        let h24 = Math.floor(tot / 60) % 24, mn = tot % 60;
+        return `${h24 % 12 || 12}:${String(mn).padStart(2, "0")} ${h24 >= 12 ? "م" : "ص"}`;
+      };
+      return [
+        { id: "fajr",    name: "الفجر",  time: to12h(noon - ha(-16.5)) },
+        { id: "dhuhr",   name: "الظهر",  time: to12h(noon + 0.03) },
+        { id: "asr",     name: "العصر",  time: to12h(noon + ha(asrAlt)) },
+        { id: "maghrib", name: "المغرب", time: to12h(noon + ha(-4)) },
+        { id: "isha",    name: "العشاء", time: to12h(noon + ha(-14)) }
+      ];
+    }
+
+    // =====================================================
+    // 2. DATA: EMBLEMS, WISDOMS, SIRAH, SCENARIOS, SIMS, ETC.
+    // =====================================================
+    const EMBLEMS = [
+      { id: "ali", imam: "الإمام علي (ع)", trait: "الهيبة وضبط اللسان", svg: `<svg viewBox="0 0 100 100"><circle cx="50" cy="48" r="42" fill="rgba(234,185,76,0.14)"/><polygon points="50,8 61,29 85,29 66,43 73,66 50,52 27,66 34,43 15,29 39,29" fill="none" stroke="#eab94c" stroke-width="1.6"/><path d="M50 18 L54 64 L50 76 L46 64 Z" fill="#eab94c"/><rect x="48" y="64" width="4" height="18" rx="2" fill="#36dfb1"/></svg>` },
+      { id: "hassan", imam: "الإمام الحسن (ع)", trait: "الحِلم والكرم", svg: `<svg viewBox="0 0 100 100"><circle cx="50" cy="48" r="42" fill="rgba(54,223,177,0.14)"/><path d="M22 76 L22 46 Q50 14 78 46 L78 76 Z" fill="none" stroke="#eab94c" stroke-width="2.2"/><circle cx="50" cy="48" r="11" fill="#eab94c"/><circle cx="55" cy="45" r="9" fill="#09241c"/></svg>` },
+      { id: "hussain", imam: "الإمام الحسين (ع)", trait: "العزة والثبات", svg: `<svg viewBox="0 0 100 100"><circle cx="50" cy="48" r="42" fill="rgba(234,185,76,0.16)"/><path d="M28 68 Q28 32 50 22 Q72 32 72 68 Z" fill="#eab94c"/><rect x="19" y="34" width="5" height="40" rx="2" fill="#d9a13b"/><rect x="76" y="34" width="5" height="40" rx="2" fill="#d9a13b"/><rect x="16" y="68" width="68" height="9" rx="2" fill="#10382b" stroke="#eab94c" stroke-width="1.5"/></svg>` },
+      { id: "sadiq", imam: "الإمام الصادق (ع)", trait: "العلم والحكمة", svg: `<svg viewBox="0 0 100 100"><circle cx="50" cy="48" r="42" fill="rgba(54,223,177,0.14)"/><path d="M18 68 Q34 58 50 66 Q66 58 82 68 L82 40 Q66 32 50 40 Q34 32 18 40 Z" fill="rgba(16,56,43,0.8)" stroke="#eab94c" stroke-width="2.2"/><circle cx="50" cy="24" r="7" fill="#ffe799"/></svg>` },
+      { id: "kadhim", imam: "الإمام الكاظم (ع)", trait: "كظم الغيظ والصبر", svg: `<svg viewBox="0 0 100 100"><circle cx="50" cy="48" r="42" fill="rgba(234,185,76,0.15)"/><path d="M22 65 Q22 40 36 33 Q50 40 50 65 Z" fill="#eab94c"/><path d="M50 65 Q50 40 64 33 Q78 40 78 65 Z" fill="#eab94c"/><rect x="16" y="65" width="68" height="10" rx="3" fill="#10382b" stroke="#eab94c" stroke-width="1.5"/></svg>` },
+      { id: "ridha", imam: "الإمام الرضا (ع)", trait: "اللطف وهيبة الحجة", svg: `<svg viewBox="0 0 100 100"><circle cx="50" cy="48" r="42" fill="rgba(234,185,76,0.16)"/><path d="M24 68 Q24 34 50 20 Q76 34 76 68 Z" fill="rgba(234,185,76,0.28)" stroke="#eab94c" stroke-width="2.2"/><path d="M36 68 Q36 44 50 35 Q64 44 64 68 Z" fill="#eab94c"/></svg>` }
+    ];
+
+    const WISDOMS = [
+      { emb: "ali", imam: "أمير المؤمنين علي (ع)", quote: "«إِذَا تَمَّ العَقلُ نَقَصَ الكَلامُ»", tip: "تطبيقك اليوم: اخفض سرعة كلامك 20% وتكلم بجمل موزونة لتكسب الهيبة فوراً." },
+      { emb: "ali", imam: "أمير المؤمنين علي (ع)", quote: "«قِيمةُ كُلِّ امرئٍ ما يُحسِنُه»", tip: "تطبيقك اليوم: أتقن عملك ودراستك اليوم؛ مهارتك الحقيقية هي أساس وقارك." },
+      { emb: "kadhim", imam: "الإمام موسى الكاظم (ع)", quote: "«لَيسَ مِنّا مَن لَم يُحاسِب نَفسَهُ في كُلِّ يَومٍ»", tip: "تطبيقك اليوم: اختم يومك بدقيقتين هدوء واضغط زر (محاسبة النفس) بصدق." },
+      { emb: "sadiq", imam: "الإمام جعفر الصادق (ع)", quote: "«شَرَفُ المُؤمِنِ صَلاتُهُ بِاللَّيلِ، وَعِزُّهُ استِغناؤُهُ عَنِ النّاسِ»", tip: "تطبيقك اليوم: قُم قبل الفجر ولو للشفع والوتر، وابنِ استقلالك المالي بعزة نفس." },
+      { emb: "hussain", imam: "الإمام الحسين (ع)", quote: "«مِن دَلائِلِ عَلاماتِ القَبولِ الجُلوسُ إِلى أَهلِ العُقولِ»", tip: "تطبيقك اليوم: استثمر وقتك مع الطموحين وأهل العلم وابتعد بلطف عن اللغو." },
+      { emb: "hassan", imam: "الإمام الحسن المجتبى (ع)", quote: "«صاحِبِ النّاسَ مِثلَ ما تُحِبُّ أَن يُصاحِبوكَ بِهِ»", tip: "تطبيقك اليوم: كن راقياً بالتعامل مع الجميع؛ احترامك دون تملّق يرفع مقامك." },
+      { emb: "ridha", imam: "الإمام علي الرضا (ع)", quote: "«مِن عَلاماتِ الفِقهِ: الحِلمُ وَالعِلمُ وَالصَّمتُ»", tip: "تطبيقك اليوم: اصمت 3 ثوانٍ قبل أي رد وقت الاستفزاز — الهدوء يربك المستفز." }
+    ];
+
+    const WAKE_SUNNAH = [
+      { id: "wk_1", title: "دعاء الاستيقاظ والشكر: «الحمد لله الذي أحيانا بعد ما أماتنا»", sub: "بداية اليوم بوعي وامتنان قبل لمس الهاتف." },
+      { id: "wk_2", title: "السواك / تنظيف الأسنان وكوب ماء فاتر", sub: "يطهّر الفم وينشط الدورة الدموية فوراً." },
+      { id: "wk_3", title: "الوضوء بوقار + ركعتان بالسحر أو الفجر", sub: "سكينة تلازمك طوال النهار." },
+      { id: "wk_4", title: "تسبيح الزهراء (ع): 34 الله أكبر، 33 الحمد لله، 33 سبحان الله", sub: "يمنح طاقة وبركة في الوقت والجهد." },
+      { id: "wk_5", title: "صدقة البكور بالسر قبل الخروج من البيت", sub: "«باكروا بالصدقة فإن البلاء لا يتخطّى الصدقة»." }
+    ];
+
+    const SLEEP_SUNNAH = [
+      { id: "sl_1", title: "إبعاد الهاتف قبل النوم بـ 20 دقيقة", sub: "حماية لصفاء الدماغ وعمق النوم." },
+      { id: "sl_2", title: "الوضوء للنوم على طهارة", sub: "من نام على طهارة كان فراشه كالمسجد." },
+      { id: "sl_3", title: "النوم على الشق الأيمن واستقبال القبلة", sub: "سنة نبوية صحية تريح القلب." },
+      { id: "sl_4", title: "تسبيح الزهراء (ع) + آية الكرسي والمعوذات", sub: "حصن ليلي وطمأنينة للقلب." },
+      { id: "sl_5", title: "العفو عمن أخطأ + نية قيام صلاة الليل والفجر", sub: "قلب صافٍ يعينك على الاستيقاظ بنشاط." }
+    ];
+
+    const ROLE_TASKS = {
+      student: [
+        { id: "t1", time: "الفجر", title: "صلاة الفجر + ورد قرآن + أذكار الصباح", desc: "ابدأ يومك بحضرة الله قبل فتح أي تطبيق.", tag: "👑 سرّ السكينة" },
+        { id: "t2", time: "الصباح", title: "جرعة تركيز صباحية (30 دقيقة)", desc: "مراجعة قوانين اليوم أو مفردات لغة.", tag: "👑 بركة البكور" },
+        { id: "t3", time: "الظهر", title: "المحاضرات بظهر مستقيم + صلاة الظهر بوقتها", desc: "إنصات عميق وحضور وقور بدون تشتت.", tag: "👑 هيبة طالب العلم" },
+        { id: "t4", time: "العصر", title: "قيلولة قصيرة + تمرين بدني أو مشي 30 د", desc: "استقامة القامة جزء من الهيبة.", tag: "👑 القوة البدنية" },
+        { id: "t5", time: "المساء", title: "بلوك الإنجاز العميق (ساعتان للهدف والمعدل)", desc: "موبايل بالصامت خارج اليد.", tag: "👑 قيمة المرء ما يحسنه" },
+        { id: "t6", time: "الليل", title: "محاسبة النفس + توثيق المحفظة + تجهيز الغد", desc: "الوضوء والنوم المبكر لقيام الفجر.", tag: "👑 ختام الملوك" }
+      ],
+      worker: [
+        { id: "t1", time: "الفجر", title: "صلاة الفجر + أذكار الصباح + صدقة البكور", desc: "حفظ وبركة في طريق العمل والرزق.", tag: "👑 بركة الرزق" },
+        { id: "t2", time: "الصباح", title: "إنجاز أهم مهام العمل بأعلى إتقان", desc: "الالتزام التام بالمواعيد والوعود.", tag: "👑 الأمانة والمهنية" },
+        { id: "t3", time: "الظهر", title: "صلاة الظهر بأول وقتها + وجبة متزنة", desc: "تجنب لغو الاستراحة والغيبة.", tag: "👑 حفظ اللسان" },
+        { id: "t4", time: "العصر", title: "ساعة تطوير مهارة أو مشروع شخصي", desc: "استثمار يومي يصنع القفزة الكبرى.", tag: "👑 بناء المستقبل" },
+        { id: "t5", time: "المساء", title: "تمرين 30 دقيقة + جلسة مودة مع الأهل", desc: "توازن بين القوة والبرّ.", tag: "👑 نهج التوازن" },
+        { id: "t6", time: "الليل", title: "محاسبة النفس + جرد المصاريف + نوم مبكر", desc: "نوم على طهارة وهدوء.", tag: "👑 استدامة الطاقة" }
+      ],
+      freelance: [
+        { id: "t1", time: "الفجر", title: "صلاة الفجر + التخطيط الهادئ لليوم", desc: "أعظم وقت لصفاء الذهن.", tag: "👑 سيادة الوقت" },
+        { id: "t2", time: "الصباح", title: "بلوك عمل عميق 1 (ساعتان بدون مشتتات)", desc: "إنجاز أصعب مخرج تقني أولاً.", tag: "👑 الإتقان" },
+        { id: "t3", time: "الظهر", title: "صلاة الظهر + متابعة العملاء بوضوح واحترام", desc: "رسائل مرتبة ومواعيد دقيقة.", tag: "👑 سمعة ذهبية" },
+        { id: "t4", time: "العصر", title: "بلوك عمل عميق 2 + توثيق الوارد والصادر", desc: "حسن التدبير ينمي قليل المال.", tag: "👑 الوعي المالي" },
+        { id: "t5", time: "المساء", title: "تمرين بدني + فك شد الجلوس + أهل", desc: "صحة الظهر والرقبة.", tag: "👑 صحة القامة" },
+        { id: "t6", time: "الليل", title: "جرد الإنجاز + محاسبة النفس + نوم مبكر", desc: "إغلاق الشاشات قبل النوم.", tag: "👑 الثبات" }
+      ]
+    };
+
+    const HAIBA_QUESTS = [
+      "اليوم في كل حوار: اصمت ثانيتين قبل الرد، وتحدث أبطأ بـ 20% من سرعتك المعتادة.",
+      "اليوم اترك هاتفك في جيبك تماماً أثناء أي جلسة مع أهلك أو أصدقائك، وكن أفضل مستمع.",
+      "اليوم طبّق قاعدة (لا تذمر ولا غيبة) لمدة 24 ساعة كاملة، ولاحظ صفاء قلبك.",
+      "اليوم راقب استقامة ظهرك وكتفيك كلما دخلت غرفة أو جلست، وألقِ السلام بصوت واضح.",
+      "اليوم اكتم خططك القادمة تماماً ولا تتحدث عن إنجاز قبل اكتماله.",
+      "اليوم إذا أخطأت في تفصيلة صغيرة، اعترف بهدوء وصححها فوراً بلا تبرير طويل."
+    ];
+
+    const HAIBA_HABITS = [
+      { id: "h1", title: "استقامة الظهر والكتفين + مشية متزنة غير متعجلة", sub: "لغة الجسد الهادئة تسبق كلامك." },
+      { id: "h2", title: "صمت الـ 3 ثوانٍ قبل الرد + نبرة صوت هادئة", sub: "التأني علامة السيادة الذاتية." },
+      { id: "h3", title: "حفظ اللسان من الغيبة والشتم وكثرة المزاح", sub: "كثرة المزاح تذهب بماء الوجه." },
+      { id: "h4", title: "النظافة والأناقة البسيطة والعطر الهادئ", sub: "الوقار يبدأ من المظهر المرتب." },
+      { id: "h5", title: "كظم الغيظ وضبط الأعصاب في الطريق والازدحام", sub: "صمتك وقت الاستفزاز يرفع قدرك." },
+      { id: "h6", title: "الوفاء بالوعد والدقة الصارمة بالمواعيد", sub: "كلمة صاحب الهيبة عقدٌ محترم." },
+      { id: "h7", title: "غضّ البصر وحفظ الخصوصية وكتمان الخطط", sub: "اعمل بصمت واترك للنجاح صوته." },
+      { id: "h8", title: "ترك الهاتف في الجيب أثناء مجالسة الناس", sub: "الحضور الذهني الكامل سرّ الكاريزما." }
+    ];
+
+    const MASTERCLASSES = [
+      { title: "1. نبرة الصوت البطيئة", body: "السرعة توحي بالتوتر. اخفض سرعتك 20%، تنفس بعمق، واختم جملك بنبرة هابطة حازمة." },
+      { title: "2. قوة الصمت المريح", body: "لا تسارع لملء الصمت بثرثرة أو ضحك عصبي؛ الشخص المرتاح مع الصمت يملك زمام المجلس." },
+      { title: "3. التواصل البصري المتزن", body: "انظر بهدوء أثناء الاستماع مع إيماءة خفيفة، والتزم غضّ البصر بأدب حيث يلزم." },
+      { title: "4. الوضوح في الحدود", body: "اللطف بلا حدود يجلب الاستغلال، والحزم بلا عنف يفرض الاحترام الدائم (حزم في لين)." },
+      { title: "5. هندسة الوقفة والجلوس", body: "ظهر مستقيم، كتفان مرتاحان للخلف، يدان هادئتان بلا هزّ ساق أو فرقعة أصابع." },
+      { title: "6. السكينة وقت الأزمات", body: "عند أي ظرف طارئ، اخفض صوتك وركز على أول خطوة عملية؛ الناس تتبع أهدأ شخص." }
+    ];
+
+    const MAWAIZ = [
+      { id: "mw1", cat: "closeness", imam: "الإمام الصادق (ع)", q: "«شرف المؤمن صلاته بالليل، وعزه استغناؤه عن الناس»", t: "اجعل لك خلوة ليلية ولو 5 دقائق؛ هي مصدر النور الداخلي الذي يكسو وجهك هيبةً ووقاراً." },
+      { id: "mw2", cat: "haiba", imam: "الإمام علي (ع)", q: "«بكثرة الصمت تكون الهيبة، وبالنصفة يكثر المواصلون»", t: "قلّل كلامك غير الضروري وأنصف الناس حتى عند الخلاف؛ ستجد الكل يقدّرك تلقائياً." },
+      { id: "mw3", cat: "wisdom", imam: "الإمام علي (ع)", q: "«لا تستوحشوا في طريق الهدى لقلة أهله»", t: "ثباتك على مبادئك وأخلاقك رغم انشغال الآخرين بالتفاهات هو قمة النضج والقوة." },
+      { id: "mw4", cat: "wealth", imam: "الإمام علي (ع)", q: "«حسن التدبير ينمي قليل المال، وسوء التدبير يفني كثيره»", t: "التوثيق اليومي وتقسيم الدخل بين الهدف والطوارئ والمصروف والصدقة يحوّل الدخل البسيط لثروة." },
+      { id: "mw5", cat: "patience", imam: "الإمام الكاظم (ع)", q: "«اجتهدوا أن يكون زمانكم أربع ساعات: لمناجاة الله، لأمر المعاش، لمعاشرة الثقات، وللذاتكم في غير محرم»", t: "التوازن يمنع الاحتراق النفسي؛ أعطِ روحك وعملك وعلاقاتك وراحتك الحلال حقها بانضباط." },
+      { id: "mw6", cat: "haiba", imam: "الإمام الباقر (ع)", q: "«إن لكل شيء قفلاً، وقفل الإيمان الرفق»", t: "الرفق مع الثبات على المبدأ أقوى ألف مرة من الصراخ والعنف." }
+    ];
+
+    const SIRAH_CASES = [
+      { cat: "insult", imam: "الإمام الحسن المجتبى (ع)", title: "عندما شتمه رجل غريب في الطريق بأقسى الألفاظ", story: "وقف رجل من أهل الشام يشتم الإمام الحسن (ع) طويلاً دون سبب، والإمام ساكت ينظر إليه بهدوء حتى فرغ الرجل.", acted: "ابتسم الإمام وقال بلطف: «أيها الشيخ أظنك غريباً، فإن كنت محتاجاً أغنيناك، وإن كنت جائعاً أشبعناك، وإن كنت لا مأوى لك آويناك» — فبكى الرجل واعتذر!", apply: "عندما يستفزك غريب أو سائق متهور، لا تنزل لمستواه؛ هدوءك وحِلمك يكسر شحنته ويرفع مقامك." },
+      { cat: "insult", imam: "الإمام موسى الكاظم (ع)", title: "مقابلة الجار المؤذي بالإحسان حتى انقلب محباً", story: "كان رجل يؤذي الإمام الكاظم (ع) بالكلام الدائم، فاقترح أصحابه معاقبته، فمنعهم الإمام.", acted: "ذهب الإمام إليه بنفسه بابتسامة، وسأله عن حاله وتفقّد زرعه وأعطاه هدية مالية كريمة، فخجل الرجل وصار يمدح الإمام في كل مجلس.", apply: "قاعدة ﴿ادفع بالتي هي أحسن﴾ ليست ضعفاً؛ إنها أعلى ذكاء عاطفي يحوّل الخصوم إلى محترمين." },
+      { cat: "dignity", imam: "الإمام زين العابدين (ع)", title: "هيبة الصمت والوقار في الحج (قصيدة الفرزدق)", story: "دخل الإمام (ع) المسجد الحرام بهدوء ووقار وسكينة دون ضجيج ولا حاشية، فتنحّى الناس له تلقائياً احتراماً وهيبة.", acted: "لم يحتج الإمام إلى استعراض أو رفع صوت؛ سكينة قلبه ووقار مشيته فرضتا الاحترام على الجميع.", apply: "الهيبة الحقيقية تأتي من الهدوء والسكينة والصدق الداخلي، لا من كثرة الكلام أو التفاخر." },
+      { cat: "principles", imam: "الإمام الحسين (ع)", title: "الثبات على المبدأ دون مساومة على الكرامة", story: "خُيّر الإمام (ع) بين التنازل عن مبدئه أو تحمّل أصعب الضغوط، فاختار عزة النفس والمبدأ.", acted: "قال بوضوح ورباطة جأش: «هيهات منا الذلة» — موقف واضح بلا تردد ولا انكسار.", apply: "في المواقف التي تمس دينك أو أمانتك (مثل الغش أو الظلم)، قل (لا) بثبات وهدوء دون خوف من لوم الناس." },
+      { cat: "finance", imam: "الإمام علي (ع)", title: "العزة بالعمل الحلال والكرم الخفي", story: "كان أمير المؤمنين (ع) يعمل بيده في البساتين ويستخرج الماء، ثم يوزع طعاماً على المحتاجين ليلاً بالسر.", acted: "جمع بين العمل اليدوي الشريف والعفة عن مال الناس والصدقة الخفية.", apply: "لا تخجل أبداً من أي عمل شريف؛ اكسب حلالك بعرقك، احفظ مالك بالتدبير، وتصدق بالسر لتنزل البركة." },
+      { cat: "stress", imam: "النبي محمد (ص) وأهل بيته (ع)", title: "الطمأنينة في لحظة الخوف الشديد والضغط", story: "عندما اشتد القلق والخوف في أصعب الظروف والغار محاصر، ساد التوتر على من حوله.", acted: "ثبت بقلب مطمئن وقال: «لا تحزن إن الله معنا»، وركّز على التخطيط الهادئ والخطوة التالية.", apply: "عندما تشعر بضغط المستقبل أو امتحان أو أزمة مفاجئة، افصل همّ الغد عن واجب الساعة الحالية وتوكل على الله." },
+      { cat: "family", imam: "بيت علي وفاطمة (ع)", title: "الرفق والتعاون والمودة داخل البيت رغم التعب", story: "رغم مشاغل الحياة وضيق الحال، ساد بينهما التقدير والتعاون والكلمة الطيبة دون تأفف أو غلظة.", acted: "كان الإمام علي (ع) يعين في شؤون البيت ويقابل أهله بالابتسامة واللين.", apply: "برّك بأهلك ولطفك معهم وقت تعبك هو مفتاح التوفيق والرزق في كل خطوات حياتك." }
+    ];
+
+    const SCENARIOS = [
+      { id: "sc1", cat: "presence", catLbl: "👑 الهيبة", title: "الدخول لمجلس أو قاعة جديدة بهيبة بدون توتر", action: "خذ نفساً هادئاً قبل الباب، افرد كتفيك، امشِ أبطأ بـ 15%، ألقِ السلام بصوت واضح، واترك موبايلك بجيبك.", script: "«السلام عليكم ورحمة الله وبركاته، مساكم الله بالخير.»", source: "﴿وَعِبَادُ الرَّحْمَٰنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا﴾ [الفرقان: 63].", avoid: "الدخول المتسرع ورأسك منحني للموبايل." },
+      { id: "sc2", cat: "presence", catLbl: "👑 الهيبة", title: "قول «لا أعرف» في نقاش أو مقابلة فتزداد هيبتك", action: "قلها بظهر مستقيم ونبرة ثابتة بلا ارتباك، وأضف موعداً للتحقق؛ الواثق لا يؤلّف إجابات وهمية.", script: "«هاي النقطة بالذات ما عندي عنها رقم دقيق هسة، أتحقق منها وأرجعلك بالجواب الصحيح.»", source: "قال الإمام علي (ع): «لا يستحي أحدكم إذا سئل عما لا يعلم أن يقول لا أعلم».", avoid: "الارتجال العشوائي الذي يكشفه المختصون فوراً." },
+      { id: "sc3", cat: "leadership", catLbl: "⚖️ القيادة", title: "إدارة الصمت في الاجتماعات وامتلاك الخلاصة", action: "استمع لكل الآراء أولاً دون مقاطعة، ثم تكلم أخيراً بـ 3 جمل منظمة تجمع الحل العملي.", script: "«بعد ما سمعت آرائكم، أشوف الخلاصة العملية اللي تخدمنا كلنا هي...»", source: "قال الإمام علي (ع): «بكثرة الصمت تكون الهيبة».", avoid: "المقاطعة المستمرة والمسارعة للكلام بكل تفصيلة." },
+      { id: "sc4", cat: "leadership", catLbl: "⚖️ القيادة", title: "النقد البنّاء: تصحيح خطأ شخص فيحبّك بدل أن يعاديك", action: "انصحه على انفراد تام، ابدأ بتقدير صادق لجهده، ثم وجّه الملاحظة للفعل لا لشخصه.", script: "«أني أقدّر تعبك، وبيني وبينك لو عدّلنا هاي النقطة البسيطة يصير شغلك بعد أروع.»", source: "«من نصح أخاه سراً فقد زانه، ومن نصحه علانية فقد شانه».", avoid: "التصحيح أو اللوم أمام الآخرين." },
+      { id: "sc5", cat: "stress", catLbl: "⚡ الاستفزاز", title: "شخص استهزأ بك أو رمى كلمة جارحة أمام الناس", action: "انظر إليه بهدوء لثانيتين بدون ابتسامة متوترة ولا غضب، ثم أجب بجملة قصيرة تعيد الإحراج إليه.", script: "«كلامك يعكس أسلوبك مو حقيقتي، عموماً خلّينا بموضوعنا.»", source: "قال الإمام علي (ع): «الحِلمُ غِطاءٌ سَاتِرٌ».", avoid: "الضحك على نفسك بتوتر أو الصراخ والانفعال." },
+      { id: "sc6", cat: "stress", catLbl: "⚡ الاستفزاز", title: "استفزاز بالشارع أو الازدحام المروري", action: "تذكّر أن مستقبلك وأعصابك أغلى من مشادة عابرة؛ لا ترد الشتيمة ولا تنزل من السيارة.", script: "«الله يسامحك ويسهّل أمرك» (بهدوء وصمت).", source: "«ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب».", avoid: "السباق والمشادات التي قد تسبب حوادث وتضيع يومك." },
+      { id: "sc7", cat: "boundaries", catLbl: "🛡️ الحدود", title: "تواصل غير رسمي أو ميانة زائدة ببيئة العمل أو الدراسة", action: "لا تكن فظاً ولا تفتح باب الاسترسال الشخصي؛ أعد الحديث فوراً للمسار المهني المختصر.", script: "«حياكم الله، بخصوص موضوع العمل/الدراسة... وبالتوفيق إن شاء الله.»", source: "﴿وَقُلْنَ قَوْلًا مَّعْرُوفًا﴾ [الأحزاب: 32].", avoid: "الردود الليلية الطويلة أو المبالغة بالمزاح والإيموجيات." },
+      { id: "sc8", cat: "boundaries", catLbl: "🛡️ الحدود", title: "الرفض المهذب (قول «لا» لطلب يستنزف وقتك)", action: "اعتذر بوضوح ولطف بجملة واحدة بدون كذب وبدون تبرير طويل يفتح باب الإلحاح.", script: "«العذر منك يا غالي، جدولي مرتبط بالتزامات مهمة هالفترة وما أگدر، إن شاء الله بوقت ثاني.»", source: "﴿لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا﴾ [البقرة: 286].", avoid: "اختلاق الأكاذيب أو الموافقة ثم التذمر." },
+      { id: "sc9", cat: "work", catLbl: "💼 العمل والدراسة", title: "تقديم عرض أو مناقشة أمام لجنة أو مدير بثقة", action: "تحدث أبطأ بـ 20%، وزّع نظرك بهدوء، استبدل كلمات الحشو بصمت ثانية واحدة، وركّز على الأرقام.", script: "«المشكلة هي كذا، والحل العملي اللي نفّذناه حقّق نتيجة كذا...»", source: "﴿رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي﴾ [طه: 25].", avoid: "قراءة الشرائح بسرعة دون تواصل بصري." },
+      { id: "sc10", cat: "money", catLbl: "💰 المال", title: "طلب دَين أو شراكة مالية مع صديق أو قريب", action: "افصل المودة عن الحساب؛ أي دَين أو شراكة يُكتب بمبلغه وموعد سداده، وإن لم تستطع فاعتذر بوضوح.", script: "«حتى تبقى أخوّتنا نظيفة للأبد، خلّينا نكتب الاتفاق والموعد مثل ما أمرنا القرآن.»", source: "﴿إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ﴾ [البقرة: 282].", avoid: "الإقراض الشفهي من مدخرات أهدافك الأساسية بالحياء." },
+      { id: "sc11", cat: "money", catLbl: "💰 المال", title: "التفاوض على سعر خدمة أو صيانة بدون غبن", action: "قارن 3 خيارات، واتفق على السعر النهائي والمواصفات قبل البدء بالعمل.", script: "«أخوي قبل ما نبدي، خلّينا نتفق عالسعر النهائي ونوع القطعة حتى نكون عالبينة.»", source: "«رحم الله رجلاً سمحاً إذا باع وإذا اشترى وإذا اقتضى».", avoid: "عبارة «بعدين نتفاهم» التي تسبب أغلب الخلافات." },
+      { id: "sc12", cat: "family", catLbl: "🏠 الأهل والمجالس", title: "جلسة فيها غيبة أو فضول شخصي حول خططك", action: "لا تشارك بالغيبة ولا تبتسم لها، غيّر الموضوع بلطف، وبخصوص خططك أجب بإجابة عامة.", script: "«الله يستر عالجميع... والله كريم، الإنسان يسعى والباقي بيد رب العالمين.»", source: "﴿وَلَا يَغْتَب بَّعْضُكُم بَعْضًا﴾ [الحجرات: 12].", avoid: "كشف تفاصيل مالك وخططك للفضوليين أو المحبطين." }
+    ];
+
+    const SIMS = [
+      { tag: "👑 الهيبة في المجلس", sit: "في تجمع عام، رمى عليك شخص نكتة فيها تقليل منك أمام الجميع والأنظار اتجهت إليك. كيف تتصرف؟", opts: [
+        { ok: true, txt: "تلتفت له بهدوء لثانيتين وتقول بنبرة منخفضة ثابتة: «كلامك يعكس أسلوبك مو حقيقتي، خلّينا بموضوعنا».", fb: "ممتاز! الهدوء مع الرد القصير المتزن يعيد الإحراج إليه ويثبت هيبتك." },
+        { ok: false, txt: "تضحك معهم بتوتر على نفسك حتى تمشي الأجواء.", fb: "الضحك على إهانة نفسك يعطي الآخرين إشارة لتكرار التجاوز." },
+        { ok: false, txt: "تصرخ وتغضب وتبدأ بالشتم أمام الجميع.", fb: "الغضب السريع يكشف أن الكلمة هزّتك ويضعف صورتك." }
+      ]},
+      { tag: "🛡️ الحدود وقول لا", sit: "صديقك يلحّ عليك للسهر لمنتصف الليل، ولديك غداً التزام مبكر وصلاة فجر. ما ردك؟", opts: [
+        { ok: true, txt: "تعتذر بصدق ولطف وتقترح بديلاً: «مشتاقلك يا غالي، عندي التزام مبكر باجر؛ نلتقي عصر الجمعة براحتنا».", fb: "رائع! الصدق الهادئ مع اقتراح بديل يحفظ وقتك وصداقتك." },
+        { ok: false, txt: "توافق على حساب نومك وصلاتك حتى لا يزعل.", fb: "المجاملة على حساب التزامك الأساسي تدمّر انضباطك." },
+        { ok: false, txt: "تختلق كذبة بأنك مريض أو مشغول بطارئ وهمي.", fb: "الكذب يضعف ثقتك بنفسك؛ الوضوح المهذب أقوى بكثير." }
+      ]},
+      { tag: "💼 الصدق المهني", sit: "سألك مديرك أو أستاذك سؤالاً تقنياً دقيقاً ولا تعرف إجابته الدقيقة حالياً.", opts: [
+        { ok: true, txt: "تبتسم بثبات وتقول: «سؤال مهم؛ حالياً لا أملك الرقم الدقيق، سأتحقق منه وأرسل لك الإجابة اليوم».", fb: "إجابة الواثقين! الصدق يمنح كل كلمة أخرى تقولها مصداقية كاملة." },
+        { ok: false, txt: "تبدأ بتأليف كلام عام طويل لتغطية عدم معرفتك.", fb: "المختصون يكشفون الارتجال فوراً ويفقدون الثقة بعملك." },
+        { ok: false, txt: "ترتبك وتنزل رأسك وتعتذر عشر مرات.", fb: "لا داعي للانكسار؛ عدم معرفة تفصيلة أمر طبيعي جداً." }
+      ]},
+      { tag: "💰 الذكاء المالي", sit: "شخص قريب طلب منك مبلغاً كبيراً من مدخرات هدفك الأساسي وقال «أرجعه لك لما تتيسر».", opts: [
+        { ok: true, txt: "تعتذر بأدب لأن المبلغ مرتبط بالتزام أساسي، وتعرض مساعدة صغيرة تقدر عليها أو كتابة موعد واضح.", fb: "حكمة عالية! حفظت هدفك ومنعت خسارة المال والعلاقة." },
+        { ok: false, txt: "تستحي وتسلمه مدخراتك بدون اتفاق مكتوب.", fb: "الحياء المالي غير المنضبط أكثر سبب للندم والقطيعة." },
+        { ok: false, txt: "تجرحه وتقول له: «أنت دائماً لا تسدّد ديونك».", fb: "الاعتذار الراقي الهادئ يكفي بلا تجريح." }
+      ]},
+      { tag: "🌙 الثبات والهمّة", sit: "رنّ منبه الفجر والسحر، والجو بارد والفراش دافئ، ونفسك تقول «نام اليوم وابدأ غداً».", opts: [
+        { ok: true, txt: "تنهض خلال 5 ثوانٍ دون نقاش مع النفس، تتوضأ وتصلّي ولو الشفع والوتر والفجر لتحفظ عهدك.", fb: "انتصار الملوك! الخمس دقائق الأولى تصنع سيادتك على نفسك طوال اليوم." },
+        { ok: false, txt: "تطفئ المنبه وتعد نفسك بصلاة طويلة غداً.", fb: "خدعة التسويف والكمالية؛ قليل دائم خير من كثير منقطع." },
+        { ok: false, txt: "تفتح الهاتف وتتصفح لساعة في السرير.", fb: "تصفح الهاتف في السرير يسرق طاقتك وصلاتك معاً." }
+      ]}
+    ];
+
+    const CORE_RULES = [
+      { title: "1. فنّ الاستماع العميق", body: "اسمع ضعف ما تتكلم وانظر للمتحدث باهتمام؛ الناس تحترم من يشعرها بالتقدير." },
+      { title: "2. قاعدة الـ 3 ثوانٍ", body: "عند الاستفزاز أو السؤال المفاجئ، اصمت 3 ثوانٍ وتنفس قبل الرد." },
+      { title: "3. قاعدة الأربعة أوعية للمال", body: "قسّم أي دخل فوراً: 50-60% للهدف، 15% للطوارئ، 20-30% للمصروف، 5% للصدقة." },
+      { title: "4. تأجيل الـ 48 ساعة قبل الشراء", body: "لأي غرض غير ضروري، انتظر يومين قبل شرائه لتتجنب الشراء العاطفي." }
+    ];
+
+    const MEAL_POOLS = {
+      breakfast: ["3 بيضات مسلوقة أو بزيت زيتون + خبز أسمر + خيار وطماطة", "شوفان بالحليب مع موزة وملعقة عسل وحفنة مكسرات", "جبن أبيض + زيتون + زعتر + بيضتان مسلوقتان + خبز شعير"],
+      snack: ["موزة + حفنة مكسرات نيئة + ماء", "تفاحة + 5 تمرات + كوب لبن", "بيضتان مسلوقتان + خيار أو برتقالة"],
+      lunch: ["صدر دجاج مشوي أو مسلوق + أرز معتدل + سلطة خضراء", "سمك مشوي + أرز + سلطة جرجير وليمون", "عدس أو فاصوليا + بروتين (لحم/بيض) + لبن وسلطة"],
+      dinner: ["لبن زبادي (روبة) + خيار ونعناع + بيضتان مسلوقتان", "تونة مصفّاة بالليمون والسلطة + نصف خبزة", "شوربة عدس دافئة + جبن قليل الدسم (خفيف قبل النوم بساعتين)"]
+    };
+
+    const WORKOUTS = [
+      { id: "wk1", title: "الأحد: دفع (صدر + أكتاف + ترايسبس)", sub: "ضغط 4×15، ضغط مائل 4×12، ضغط أكتاف 3×12" },
+      { id: "wk2", title: "الاثنين: سحب واستقامة ظهر (ظهر + بطن)", sub: "عقلة أو سحب 4×10، تجديف 4×12، بلانك 3×45 ث" },
+      { id: "wk3", title: "الثلاثاء: راحة عضلية + مشي بوقار 20 د", sub: "تدريب استقامة الظهر والكتفين أثناء المشي" },
+      { id: "wk4", title: "الأربعاء: أرجل وثبات (سكوات + طعن)", sub: "سكوات 4×20، طعن 3×15، إطالة أسفل الظهر" },
+      { id: "wk5", title: "الخميس: إطالة الرقبة والظهر (20 د)", sub: "مهم جداً لإزالة تقوّس الجلوس الطويل" },
+      { id: "wk6", title: "الجمعة: كارديو خفيف ولياقة قلبية", sub: "هرولة أو نط حبل 20-25 دقيقة" },
+      { id: "wk7", title: "السبت: تمرين شامل (Full Body)", sub: "ضغط + سكوات + سحب + بلانك × 3-4 جولات" }
+    ];
+
+    const ZIYARAT_DAILY = [
+      { id: "zd1", title: "الصلوات الخمس بأول أوقاتها وبخشوع", sub: "عمود السكينة والتوفيق." },
+      { id: "zd2", title: "ورد القرآن اليومي (صفحتان على الأقل)", sub: "5 دقائق تصقل القلب واللسان." },
+      { id: "zd3", title: "أذكار الصباح والمساء وتسبيح الزهراء (ع)", sub: "حصن وطمأنينة طوال اليوم." },
+      { id: "zd4", title: "صلاة الليل والصدقة اليومية", sub: "سرّ النور والبركة ودفع البلاء." }
+    ];
+
+    // =====================================================
+    // 3. STATE, DEFAULTS, FEATURE TOGGLES & APPEARANCE
+    // =====================================================
+    const STORE_KEY = "mithaq_full_custom_v1";
+
+    const THEME_LIST = [
+      { id: "emerald",  name: "زمردي",   c1: "#0e3529", c2: "#eab94c" },
+      { id: "royal",    name: "ملكي",    c1: "#0f3f4a", c2: "#f2c252" },
+      { id: "sapphire", name: "ياقوتي",  c1: "#16274d", c2: "#2fd8ff" },
+      { id: "amoled",   name: "AMOLED",  c1: "#000000", c2: "#eab94c" },
+      { id: "desert",   name: "رملي",    c1: "#362514", c2: "#f2b857" },
+      { id: "olive",    name: "زيتوني",  c1: "#23331e", c2: "#d9be64" },
+      { id: "burgundy", name: "عنابي",   c1: "#3d1221", c2: "#ebbe67" },
+      { id: "light",    name: "نهاري",   c1: "#f4f1ea", c2: "#0e8a6b" }
+    ];
+
+    const ACCENT_PRESETS = ["#eab94c", "#36dfb1", "#2fd8ff", "#24dc92", "#ff9950", "#b288ff", "#ff5570"];
+
+    const TAB_META = [
+      { id: "daily",    ico: "📅", label: "يومي",    always: true },
+      { id: "haiba",    ico: "👑", label: "الهيبة",  desc: "تحدي الهيبة، عادات الوقار، لغة الجسد والمواعظ" },
+      { id: "nahj",     ico: "🛡️", label: "نهجهم",   desc: "كيف تصرفوا (ع)، موسوعة المواقف، المحاكي والمستشار الفوري" },
+      { id: "fitness",  ico: "🍽️", label: "تمرين",   desc: "مقترح الوجبات الاقتصادية وخطة التمرين الأسبوعية" },
+      { id: "ziyarat",  ico: "🕌", label: "روحانيات", desc: "الأوراد اليومية وجدول الزيارات والإحصاءات الروحانية" },
+      { id: "roadmap",  ico: "🗺️", label: "هدفي",    desc: "خارطة الطريق نحو هدفك الكبير وميثاق القواعد الذاتية" },
+      { id: "money",    ico: "💰", label: "المحفظة", desc: "المحافظ الثلاث، سجل الوارد والصادر وتصدير Excel/PDF" },
+      { id: "settings", ico: "⚙️", label: "تخصيص",   always: true }
+    ];
+
+    const WIDGET_META = [
+      { id: "dailyWisdom",   name: "✨ بطاقة الحكمة اليومية",     desc: "الحكمة والرمز النوراني أعلى الشاشة" },
+      { id: "heroDashboard", name: "📊 لوحة الإنجاز والرتبة والـ XP", desc: "حلقة التقدم، السلسلة، والأركان الأربعة" },
+      { id: "prayers",       name: "🕌 مواقيت الصلوات الخمس",      desc: "حساب فلكي تلقائي أوفلاين حسب مدينتك" },
+      { id: "water",         name: "💧 عداد شرب الماء (8 أكواب)",  desc: "متابعة شرب الماء اليومي" },
+      { id: "nightPrayer",   name: "🌙 متتبع صلاة الليل (11 ركعة)", desc: "متابعة الركعات والشفع والوتر مع الدليل" },
+      { id: "sadaqah",       name: "🤲 متتبع الصدقة اليومية",      desc: "تسجيل الصدقة المالية والمعنوية وربطها بالمحفظة" },
+      { id: "wakeSleep",     name: "🌅 ميثاق الاستيقاظ والنوم",    desc: "بطاقتا سنن الاستيقاظ والنوم اليومية" },
+      { id: "wins",          name: "🏆 سجل الانتصارات اليومية",    desc: "تدوين إنجازاتك ومواقفك المشرفة" },
+      { id: "dualMode",      name: "👁️ شريط الخصوصية والإخفاء",    desc: "زر التبديل السريع لواجهة هادئة عامة" }
+    ];
+
+    function escapeHTML(s) {
+      return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    }
+    function dateKey(d) {
+      return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+    }
+    function todayKey() { return dateKey(new Date()); }
+    function weekKey() { const d = new Date(); return dateKey(new Date(d.getFullYear(), d.getMonth(), d.getDate() - d.getDay())); }
+
+    function defaultState() {
+      const target = new Date(); target.setFullYear(target.getFullYear() + 1);
+      return {
+        onboarded: false,
+        profile: { name: "", goal: "تحقيق هدفي الكبير", targetDate: target.toISOString().slice(0,10), cityId: "baghdad", currency: "د.ع", role: "student" },
+        pinCode: "",
+        appearance: {
+          theme: "emerald", accent: "", pattern: "arabesque",
+          cardStyle: "default", fontFam: "system", fontSize: 15, radius: 18,
+          compact: false, bgImage: "", bgDim: 65
+        },
+        modules: {
+          tabs: { haiba: true, nahj: true, fitness: true, ziyarat: true, roadmap: true, money: true },
+          widgets: { dailyWisdom: true, heroDashboard: true, prayers: true, water: true, nightPrayer: true, sadaqah: true, wakeSleep: true, wins: true, dualMode: false }
+        },
+        points: 0, streak: 0, lastStreakDate: "",
+        wisdomIdx: 0, questIdx: 0, mealSeed: 0, hideDone: false,
+        nightTotal: 0, sadaqahDays: 0, lastNightDate: "", lastSadDate: "",
+        customTasks: [], wins: [], myCases: [], favScenarios: {}, simSolved: {},
+        ziyaratTrips: [
+          { id: "zt1", title: "🕌 زيارة دينية أو مجلس علم أسبوعي", sub: "تجديد الروح والسكينة" },
+          { id: "zt2", title: "🤝 صلة رحم وزيارة الأقارب", sub: "بركة في العمر والرزق" }
+        ],
+        milestones: [
+          { id: "m1", title: "المرحلة 1: تثبيت العادات اليومية الأساسية لمدة 21 يوماً", done: false },
+          { id: "m2", title: "المرحلة 2: إنجاز أول مشروع عملي أو معلم مهم نحو الهدف", done: false },
+          { id: "m3", title: "المرحلة 3: الوصول إلى الاستعداد الكامل للهدف الكبير", done: false }
+        ],
+        charter: [
+          { id: "ch1", title: "لا تصفح عشوائي قبل إنجاز 75% من مهام اليوم", done: false },
+          { id: "ch2", title: "لا يوم صفر — حتى وقت التعب أنجز النسخة المصغرة", done: false },
+          { id: "ch3", title: "توثيق كل مصروف ودخل في نفس اليوم", done: false }
+        ],
+        ledger: [],
+        days: {}, weeks: {}
+      };
+    }
+
+    let state = (() => {
+      try {
+        const raw = localStorage.getItem(STORE_KEY);
+        if (raw) {
+          const p = JSON.parse(raw);
+          const def = defaultState();
+          return {
+            ...def, ...p,
+            profile: { ...def.profile, ...(p.profile || {}) },
+            appearance: { ...def.appearance, ...(p.appearance || {}) },
+            modules: {
+              tabs: { ...def.modules.tabs, ...(p.modules && p.modules.tabs ? p.modules.tabs : {}) },
+              widgets: { ...def.modules.widgets, ...(p.modules && p.modules.widgets ? p.modules.widgets : {}) }
+            }
+          };
+        }
+      } catch(e) {}
+      return defaultState();
+    })();
+
+    let activeView = "daily", currentTxType = "in", activeScCat = "all", activeSirahCat = "all", activeMawaizCat = "all", simIdx = 0;
+
+    function saveState() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch(e) { toast("⚠️ مساحة التخزين ممتلئة (جرب تقليل حجم صورة الخلفية)"); } }
+    function getDay() {
+      const k = todayKey();
+      if (!state.days[k]) state.days[k] = { prayers: {}, water: 0, night: {}, sadaqah: "", sadaqahAmt: 0, wake: {}, sleep: {}, tasks: {}, haiba: {}, zDaily: {}, wisdomDone: false, questDone: false, pct: 0 };
+      return state.days[k];
+    }
+    function getWeek() { const k = weekKey(); if (!state.weeks[k]) state.weeks[k] = {}; return state.weeks[k]; }
+    function toast(msg) {
+      const el = document.getElementById("toastBox");
+      el.textContent = msg; el.classList.add("show");
+      clearTimeout(window._tt); window._tt = setTimeout(() => el.classList.remove("show"), 2400);
+    }
+    function curSym() { return state.profile.currency || "د.ع"; }
+
+    // =====================================================
+    // 4. APPEARANCE & FEATURE TOGGLES ENGINE
+    // =====================================================
+    function applyAppearance() {
+      const a = state.appearance;
+      document.body.className = "";
+      if (a.theme && a.theme !== "emerald") document.body.classList.add("theme-" + a.theme);
+      if (a.pattern && a.pattern !== "arabesque") document.body.classList.add("pat-" + a.pattern);
+      if (a.cardStyle && a.cardStyle !== "default") document.body.classList.add("style-" + a.cardStyle);
+      if (a.compact) document.body.classList.add("density-compact");
+
+      const root = document.documentElement.style;
+      if (a.accent) root.setProperty("--gold", a.accent);
+      else root.removeProperty("--gold");
+
+      root.setProperty("--base-font", (a.fontSize || 15) + "px");
+      root.setProperty("--radius", (a.radius || 18) + "px");
+      root.setProperty("--bg-dim", ((a.bgDim || 65) / 100).toFixed(2));
+
+      const fonts = {
+        system: 'system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif',
+        naskh: '"Traditional Arabic", "Amiri", "Geeza Pro", Georgia, serif',
+        tahoma: 'Tahoma, Geneva, Verdana, sans-serif',
+        serif: 'Georgia, "Times New Roman", serif'
+      };
+      root.setProperty("--font-fam", fonts[a.fontFam] || fonts.system);
+
+      const bgL = document.getElementById("customBgLayer");
+      if (a.bgImage) {
+        bgL.style.backgroundImage = `url("${a.bgImage}")`;
+        document.body.classList.add("has-wallpaper");
+        document.getElementById("removeBgBtn").style.display = "inline-block";
+        document.getElementById("bgDimWrap").style.display = "block";
+      } else {
+        bgL.style.backgroundImage = "";
+        document.body.classList.remove("has-wallpaper");
+        document.getElementById("removeBgBtn").style.display = "none";
+        document.getElementById("bgDimWrap").style.display = "none";
+      }
+
+      // Sync controls
+      document.getElementById("cardStyleSel").value = a.cardStyle || "default";
+      document.getElementById("fontFamSel").value = a.fontFam || "system";
+      document.getElementById("fontSizeRange").value = a.fontSize || 15;
+      document.getElementById("fontSizeLbl").textContent = (a.fontSize || 15) + "px";
+      document.getElementById("radiusRange").value = a.radius || 18;
+      document.getElementById("radiusLbl").textContent = (a.radius || 18) + "px";
+      document.getElementById("bgDimRange").value = a.bgDim || 65;
+      document.getElementById("bgDimLbl").textContent = (a.bgDim || 65) + "%";
+      document.getElementById("compactChk").checked = !!a.compact;
+
+      document.querySelectorAll("#patternChips .filter-chip").forEach(b => b.classList.toggle("active", b.dataset.pat === (a.pattern || "arabesque")));
+      renderAppearancePickers();
+    }
+
+    function renderAppearancePickers() {
+      const a = state.appearance;
+      document.getElementById("themeGrid").innerHTML = THEME_LIST.map(t => `
+        <button class="swatch-btn ${a.theme === t.id ? "active" : ""}" onclick="setTheme('${t.id}')">
+          <span class="dot-swatch" style="background:linear-gradient(135deg,${t.c1} 50%,${t.c2} 50%);"></span>${t.name}
+        </button>`).join("");
+
+      document.getElementById("accentRow").innerHTML = ACCENT_PRESETS.map(c => `
+        <button class="accent-dot ${a.accent === c ? "active" : ""}" style="background:${c};" onclick="setAccent('${c}')"></button>`).join("") +
+        `<input type="color" value="${a.accent || '#eab94c'}" onchange="setAccent(this.value)" title="اختر أي لون" />
+         <button class="btn btn-ghost" style="padding:4px 8px;font-size:0.7rem;" onclick="setAccent('')">تلقائي</button>`;
+    }
+
+    function setTheme(id) { state.appearance.theme = id; saveState(); applyAppearance(); toast("🎨 تم تغيير الثيم"); }
+    function setAccent(c) { state.appearance.accent = c; saveState(); applyAppearance(); }
+    function setPattern(p) { state.appearance.pattern = p; saveState(); applyAppearance(); }
+    function setCardStyle(s) { state.appearance.cardStyle = s; saveState(); applyAppearance(); }
+    function setFontFamily(f) { state.appearance.fontFam = f; saveState(); applyAppearance(); }
+    function setFontSize(v) { state.appearance.fontSize = Number(v); saveState(); applyAppearance(); }
+    function setRadius(v) { state.appearance.radius = Number(v); saveState(); applyAppearance(); }
+    function setBgDim(v) { state.appearance.bgDim = Number(v); saveState(); applyAppearance(); }
+    function setCompact(v) { state.appearance.compact = !!v; saveState(); applyAppearance(); }
+
+    function handleBgUpload(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          const maxW = 1080;
+          let w = img.width, h = img.height;
+          if (w > maxW) { h = Math.round(h * (maxW / w)); w = maxW; }
+          const cv = document.createElement("canvas"); cv.width = w; cv.height = h;
+          cv.getContext("2d").drawImage(img, 0, 0, w, h);
+          state.appearance.bgImage = cv.toDataURL("image/jpeg", 0.72);
+          saveState(); applyAppearance(); toast("🖼️ تم تعيين خلفية جهازك بنجاح!");
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function removeCustomBg() { state.appearance.bgImage = ""; saveState(); applyAppearance(); toast("تمت إزالة صورة الخلفية"); }
+    function resetAppearance() {
+      state.appearance = defaultState().appearance;
+      saveState(); applyAppearance(); toast("🔄 تمت استعادة الشكل الافتراضي");
+    }
+
+    function applyModules() {
+      const tMap = state.modules.tabs, wMap = state.modules.widgets;
+
+      // Dynamic Bottom Nav
+      const nav = document.getElementById("bottomNav");
+      nav.innerHTML = TAB_META.filter(t => t.always || tMap[t.id]).map(t => `
+        <button class="nav-btn ${activeView === t.id ? "active" : ""}" id="nav-${t.id}" onclick="openView('${t.id}')">
+          <span class="ico">${t.ico}</span>${t.label}
+        </button>`).join("");
+
+      // If active tab was turned off, switch to daily
+      if (activeView !== "daily" && activeView !== "settings" && !tMap[activeView]) openView("daily");
+
+      // Widgets visibility
+      const setVis = (id, show) => { const el = document.getElementById(id); if (el) el.style.display = show ? "" : "none"; };
+      setVis("wid-dailyWisdom", wMap.dailyWisdom);
+      setVis("wid-heroDashboard", wMap.heroDashboard);
+      setVis("wid-prayers", wMap.prayers);
+      setVis("wid-water", wMap.water);
+      setVis("wid-nightPrayer", wMap.nightPrayer);
+      setVis("wid-sadaqah", wMap.sadaqah);
+      setVis("wid-nightSadRow", wMap.nightPrayer || wMap.sadaqah);
+      setVis("dailySpiritualCard", wMap.prayers || wMap.water || wMap.nightPrayer || wMap.sadaqah);
+      setVis("wid-wakeSleep", wMap.wakeSleep);
+      setVis("wid-wins", wMap.wins);
+      setVis("dualModeBar", wMap.dualMode);
+      if (!wMap.dualMode) switchShell("private");
+
+      // Render toggle switches in Settings
+      document.getElementById("tabTogglesList").innerHTML = TAB_META.filter(t => !t.always).map(t => `
+        <div class="toggle-row">
+          <div class="toggle-info"><b>${t.ico} ${t.label}</b><span>${t.desc}</span></div>
+          <label class="switch"><input type="checkbox" ${tMap[t.id] ? "checked" : ""} onchange="toggleTabModule('${t.id}', this.checked)" /><span class="slider"></span></label>
+        </div>`).join("");
+
+      document.getElementById("widgetTogglesList").innerHTML = WIDGET_META.map(w => `
+        <div class="toggle-row">
+          <div class="toggle-info"><b>${w.name}</b><span>${w.desc}</span></div>
+          <label class="switch"><input type="checkbox" ${wMap[w.id] ? "checked" : ""} onchange="toggleWidgetModule('${w.id}', this.checked)" /><span class="slider"></span></label>
+        </div>`).join("");
+    }
+
+    function toggleTabModule(id, on) { state.modules.tabs[id] = on; saveState(); applyModules(); toast(on ? "✅ تم تشغيل القسم" : "🔕 تم إخفاء القسم (بياناتك محفوظة)"); }
+    function toggleWidgetModule(id, on) { state.modules.widgets[id] = on; saveState(); applyModules(); toast(on ? "✅ تم إظهار البطاقة" : "🔕 تم إخفاء البطاقة"); }
+
+    // =====================================================
+    // 5. DUAL SHELL, ONBOARDING, PIN & NOTIFICATIONS
+    // =====================================================
+    function switchShell(mode) {
+      const pub = document.getElementById("publicShell"), priv = document.getElementById("privateShell"), nav = document.getElementById("bottomNav");
+      const bPub = document.getElementById("btnModePublic"), bPriv = document.getElementById("btnModePrivate");
+      if (mode === "public") {
+        pub.classList.add("active"); priv.classList.remove("active"); nav.classList.add("hidden");
+        bPub.className = "mode-pill active-pub"; bPriv.className = "mode-pill";
+      } else {
+        pub.classList.remove("active"); priv.classList.add("active"); nav.classList.remove("hidden");
+        bPub.className = "mode-pill"; bPriv.className = "mode-pill active-priv";
+      }
+    }
+    function requestPrivateShell() {
+      if (state.pinCode && !document.getElementById("privateShell").classList.contains("active")) {
+        document.getElementById("pinLockOverlay").classList.add("show");
+      } else switchShell("private");
+    }
+    function renderCalmApps() {
+      const apps = [["📞","الهاتف","tel:"],["💬","الرسائل","sms:"],["🟢","واتساب","https://wa.me/"],["✈️","تيليغرام","https://t.me/"],["🗺️","الخرائط","https://maps.google.com/"],["📧","جيميل","mailto:"]];
+      document.getElementById("calmAppsGrid").innerHTML = apps.map(([i,n,u]) => `<div class="app-tile" onclick="window.open('${u}','_blank')"><div style="font-size:1.6rem;">${i}</div><div style="font-size:0.78rem;font-weight:700;">${n}</div></div>`).join("");
+    }
+
+    function fillCitySelect() {
+      const sel = document.getElementById("obCity");
+      sel.innerHTML = CITIES.map(c => `<option value="${c.id}">${c.name}</option>`).join("");
+      sel.value = state.profile.cityId || "baghdad";
+    }
+    function reopenOnboarding() {
+      fillCitySelect();
+      document.getElementById("obName").value = state.profile.name || "";
+      document.getElementById("obGoal").value = state.profile.goal || "";
+      document.getElementById("obDate").value = state.profile.targetDate || "";
+      document.getElementById("obCurrency").value = state.profile.currency || "د.ع";
+      document.getElementById("obRole").value = state.profile.role || "student";
+      document.getElementById("onboardingOverlay").classList.add("show");
+    }
+    function completeOnboarding() {
+      state.profile = {
+        name: document.getElementById("obName").value.trim() || "صاحب الهمّة",
+        goal: document.getElementById("obGoal").value.trim() || "تحقيق هدفي الكبير",
+        targetDate: document.getElementById("obDate").value || defaultState().profile.targetDate,
+        cityId: document.getElementById("obCity").value || "baghdad",
+        currency: document.getElementById("obCurrency").value || "د.ع",
+        role: document.getElementById("obRole").value || "student"
+      };
+      state.onboarded = true; saveState();
+      document.getElementById("onboardingOverlay").classList.remove("show");
+      renderAll(); toast(`🕌 أهلاً بك يا ${state.profile.name}!`);
+    }
+    function verifyPinUnlock() {
+      if ((document.getElementById("pinUnlockInput").value || "").trim() === state.pinCode) {
+        document.getElementById("pinLockOverlay").classList.remove("show");
+        document.getElementById("pinUnlockInput").value = "";
+        switchShell("private");
+      } else toast("❌ الرمز غير صحيح");
+    }
+    function openPinModal() {
+      showModal("🔑 قفل PIN", state.pinCode ? "اكتب رمزاً جديداً (4 أرقام) أو اتركه فارغاً لإلغائه:" : "اكتب رمزاً من 4 أرقام:", `<input type="password" id="newPinVal" inputmode="numeric" maxlength="6" placeholder="1234" style="text-align:center;font-size:1.2rem;letter-spacing:6px;" />`, [
+        { txt: "حفظ", cls: "btn-green", fn: () => {
+          const v = (document.getElementById("newPinVal").value || "").trim();
+          if (v && v.length < 4) { toast("أدخل 4 أرقام على الأقل"); return; }
+          state.pinCode = v; saveState(); closeModal(); updatePinBtn();
+          toast(v ? "🔐 تم تفعيل القفل" : "تم إلغاء القفل");
+        }},
+        { txt: "إلغاء", cls: "btn-ghost", fn: closeModal }
+      ]);
+    }
+    function updatePinBtn() { document.getElementById("pinBtn").textContent = state.pinCode ? "🔐 تعديل/إلغاء PIN" : "🔑 قفل PIN"; }
+
+    let audioCtx = null;
+    function playChime() {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        [587, 880, 1174].forEach((f, i) => {
+          const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+          o.type = "sine"; o.frequency.value = f;
+          const t = audioCtx.currentTime + i * 0.1;
+          g.gain.setValueAtTime(0.001, t); g.gain.exponentialRampToValueAtTime(0.2, t + 0.02); g.gain.exponentialRampToValueAtTime(0.001, t + 0.28);
+          o.connect(g); g.connect(audioCtx.destination); o.start(t); o.stop(t + 0.3);
+        });
+      } catch(e) {}
+    }
+    async function scheduleNativeNotif(title, body, delaySec) {
+      const cap = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.LocalNotifications;
+      if (cap) {
+        try {
+          await cap.requestPermissions();
+          await cap.schedule({ notifications: [{ id: Math.floor(Date.now() % 100000), title, body, schedule: { at: new Date(Date.now() + Math.max(1, delaySec) * 1000) } }] });
+          return true;
+        } catch(e) {}
+      }
+      if ("Notification" in window && Notification.permission === "granted") {
+        setTimeout(() => { try { new Notification(title, { body }); } catch(e) {} }, delaySec * 1000);
+        return true;
+      }
+      return false;
+    }
+    async function testNativeNotif() {
+      playChime();
+      const ok = await scheduleNativeNotif("🕌 ميثاق — تذكير الوقار", "حافظ على هدوئك وانضباطك الآن!", 2);
+      toast(ok ? "🔔 سيصلك إشعار بعد ثانيتين" : "🔊 تم اختبار الصوت بنجاح");
+    }
+
+    // =====================================================
+    // 6. DAILY, WISDOM & HERO RENDERING
+    // =====================================================
+    function renderWisdom() {
+      const w = WISDOMS[((state.wisdomIdx || 0) % WISDOMS.length + WISDOMS.length) % WISDOMS.length];
+      const emb = EMBLEMS.find(e => e.id === w.emb) || EMBLEMS[0];
+      document.getElementById("wisdomSvgBox").innerHTML = emb.svg;
+      document.getElementById("wisdomImam").textContent = w.imam;
+      document.getElementById("wisdomQuote").textContent = w.quote;
+      document.getElementById("wisdomTip").textContent = w.tip;
+    }
+    function nextWisdom() { state.wisdomIdx = (state.wisdomIdx + 1) % WISDOMS.length; saveState(); renderWisdom(); }
+    function pledgeWisdom() {
+      const d = getDay(); if (d.wisdomDone) { toast("✅ عاهدت نفسك اليوم بالفعل"); return; }
+      d.wisdomDone = true; state.points += 15; saveState(); playChime(); updateHero(); toast("🕌 بارك الله فيك (+15 XP)");
+    }
+
+    function getAllTasks() { return [...(ROLE_TASKS[state.profile.role] || ROLE_TASKS.student), ...(state.customTasks || [])]; }
+
+    function updateHero() {
+      const d = getDay(), tasks = getAllTasks();
+      const done = tasks.filter(t => d.tasks[t.id]).length;
+      const pct = tasks.length ? Math.round((done / tasks.length) * 100) : 0;
+      d.pct = pct;
+
+      const tk = todayKey();
+      if (pct >= 80 && state.lastStreakDate !== tk) {
+        const y = new Date(); y.setDate(y.getDate() - 1);
+        state.streak = (state.lastStreakDate === dateKey(y)) ? state.streak + 1 : 1;
+        state.lastStreakDate = tk; saveState();
+      }
+
+      document.getElementById("heroTitle").textContent = `🕌 ميثاق ${state.profile.name || "الهمّة"}`;
+      document.getElementById("heroSub").textContent = `الهدف: ${state.profile.goal || ""}`;
+      document.getElementById("ringFg").style.strokeDashoffset = 264 * (1 - pct / 100);
+      document.getElementById("todayPct").textContent = `${pct}%`;
+      document.getElementById("todayCount").textContent = `${done} / ${tasks.length}`;
+
+      const xp = state.points || 0;
+      const ranks = [[0,"🔰 طالبُ همّة",300],[300,"⚙️ صاحبُ انضباط",800],[800,"👑 صاحبُ وقار وهيبة",1600],[1600,"🏆 قدوة وحكيم",3000]];
+      let r = ranks[0]; ranks.forEach(x => { if (xp >= x[0]) r = x; });
+      document.getElementById("rankBadge").textContent = r[1];
+      document.getElementById("xpText").textContent = `${xp} / ${r[2]} XP`;
+      document.getElementById("xpFill").style.width = `${Math.min(100, Math.round(((xp - r[0]) / Math.max(1, r[2] - r[0])) * 100))}%`;
+      document.getElementById("streakVal").textContent = `${state.streak || 0} 🔥`;
+      document.getElementById("pointsVal").textContent = xp;
+
+      const daysLeft = Math.max(0, Math.ceil((new Date(state.profile.targetDate || Date.now()) - new Date()) / 86400000));
+      document.getElementById("daysLeftVal").textContent = daysLeft;
+
+      // 4 Pillars
+      const pDone = Object.values(d.prayers).filter(Boolean).length;
+      const godPct = Math.min(100, Math.round((pDone / 5) * 70 + (d.sadaqah ? 15 : 0) + (Object.values(d.night).some(Boolean) ? 15 : 0)));
+      const hDone = HAIBA_HABITS.filter(h => d.haiba[h.id]).length;
+      const haibaPct = Math.round((hDone / HAIBA_HABITS.length) * 100);
+      const wisPct = Math.min(100, (d.wisdomDone ? 50 : 0) + (d.questDone ? 50 : 0));
+      const setP = (lbl, bar, v) => { document.getElementById(lbl).textContent = v + "%"; document.getElementById(bar).style.width = v + "%"; };
+      setP("pilGod", "pilGodBar", godPct); setP("pilHaiba", "pilHaibaBar", haibaPct);
+      setP("pilWisdom", "pilWisdomBar", wisPct); setP("pilGoal", "pilGoalBar", pct);
+
+      // Week strip
+      const names = ["أحد","إثنين","ثلاثاء","أربعاء","خميس","جمعة","سبت"];
+      let ws = "";
+      for (let off = 6; off >= 0; off--) {
+        const dt = new Date(); dt.setDate(dt.getDate() - off);
+        const k = dateKey(dt), dp = state.days[k] ? (state.days[k].pct || 0) : 0;
+        const cls = (dp >= 80 ? "good" : dp >= 45 ? "mid" : "") + (k === tk ? " today-ring" : "");
+        ws += `<div class="day-pill ${cls}">${names[dt.getDay()]}<b>${dp}%</b></div>`;
+      }
+      document.getElementById("weekStrip").innerHTML = ws;
+    }
+
+    function renderDaily() {
+      const d = getDay(), city = CITIES.find(c => c.id === state.profile.cityId) || CITIES[0];
+      const prayers = calcPrayerTimes(new Date(), city);
+      document.getElementById("prayerCityTitle").textContent = `🕌 الصلوات الخمس (${city.name})`;
+      let pDone = 0;
+      document.getElementById("prayerRow").innerHTML = prayers.map(p => {
+        const ok = !!d.prayers[p.id]; if (ok) pDone++;
+        return `<button class="prayer-btn ${ok?"done":""}" onclick="togglePrayer('${p.id}')">${ok?"✅ ":""}${p.name}<span>${p.time}</span></button>`;
+      }).join("");
+      document.getElementById("prayerCountBadge").textContent = `${pDone} / 5`;
+
+      let wHtml = "";
+      for (let i = 1; i <= 8; i++) wHtml += `<button class="cup-btn ${i<=d.water?"filled":""}" onclick="setWater(${i})">${i<=d.water?"💧":i}</button>`;
+      document.getElementById("waterRow").innerHTML = wHtml;
+      document.getElementById("waterBadge").textContent = `${d.water} / 8`;
+
+      const steps = [["n1","2 ركعة",2],["n2","2 ركعة",2],["n3","2 ركعة",2],["n4","2 ركعة",2],["sh","الشفع",2],["wt","الوتر",1]];
+      let nSum = 0;
+      document.getElementById("nightGrid").innerHTML = steps.map(([id,l,r]) => {
+        const ok = !!d.night[id]; if (ok) nSum += r;
+        return `<button class="chip-btn ${ok?"done":""}" onclick="toggleNight('${id}')">${ok?"✅ ":""}${l}</button>`;
+      }).join("");
+      document.getElementById("nightBadge").textContent = `${nSum} / 11`;
+      document.getElementById("nightMeta").textContent = `الإجمالي: ${state.nightTotal || 0} ليلة`;
+      document.getElementById("sadBadge").textContent = d.sadaqah ? `✅ ${d.sadaqah}` : "لم تُسجّل";
+      document.getElementById("sadMeta").textContent = `أيام الصدقة: ${state.sadaqahDays || 0}`;
+
+      // Wake & Sleep
+      let wc = 0, sc = 0;
+      document.getElementById("wakeList").innerHTML = WAKE_SUNNAH.map(item => {
+        const ok = !!d.wake[item.id]; if (ok) wc++;
+        return `<div class="check-row ${ok?"done-row":""}" onclick="toggleRitual('wake','${item.id}')"><div class="mini-chk">✓</div><div class="row-txt">${item.title}<span class="row-sub">${item.sub}</span></div></div>`;
+      }).join("");
+      document.getElementById("wakeBadge").textContent = `${wc} / ${WAKE_SUNNAH.length}`;
+
+      document.getElementById("sleepList").innerHTML = SLEEP_SUNNAH.map(item => {
+        const ok = !!d.sleep[item.id]; if (ok) sc++;
+        return `<div class="check-row ${ok?"done-row":""}" onclick="toggleRitual('sleep','${item.id}')"><div class="mini-chk">✓</div><div class="row-txt">${item.title}<span class="row-sub">${item.sub}</span></div></div>`;
+      }).join("");
+      document.getElementById("sleepBadge").textContent = `${sc} / ${SLEEP_SUNNAH.length}`;
+
+      // Tasks
+      document.getElementById("hideDoneBtn").textContent = state.hideDone ? "👁️ إظهار المنجز" : "👁️ إخفاء المنجز";
+      const tasks = getAllTasks().filter(t => !(state.hideDone && d.tasks[t.id]));
+      document.getElementById("taskList").innerHTML = tasks.length ? tasks.map(t => {
+        const ok = !!d.tasks[t.id], isC = String(t.id).startsWith("u_");
+        return `<div class="task-item ${ok?"done":""}">
+          <div class="chk-box" onclick="toggleTask('${t.id}')">✓</div>
+          <div style="flex:1;">
+            <span class="badge" style="margin-bottom:4px;display:inline-block;">🕒 ${escapeHTML(t.time)}</span>
+            <div class="t-title">${escapeHTML(t.title)}</div>
+            ${t.desc ? `<div class="t-sub">${escapeHTML(t.desc)}</div>` : ""}
+            ${t.tag ? `<div class="t-tag">${escapeHTML(t.tag)}</div>` : ""}
+          </div>
+          ${isC ? `<button class="btn btn-ghost" style="padding:4px 8px;color:var(--red);" onclick="delUserTask('${t.id}')">🗑️</button>` : ""}
+        </div>`;
+      }).join("") : `<p style="text-align:center;color:var(--green);padding:12px;">🏆 أتممت جميع المهام الظاهرة!</p>`;
+
+      // Wins
+      document.getElementById("winsList").innerHTML = (state.wins || []).slice(0, 6).map(w =>
+        `<div style="display:flex;justify-content:space-between;background:var(--bg2);padding:7px 10px;border-radius:10px;margin-top:6px;font-size:0.79rem;"><span>🏅 ${escapeHTML(w.txt)}</span><span style="color:var(--gold);font-size:0.7rem;">${escapeHTML(w.date)}</span></div>`
+      ).join("");
+
+      updateHero();
+    }
+
+    function togglePrayer(id) { const d = getDay(); d.prayers[id] = !d.prayers[id]; state.points = Math.max(0, state.points + (d.prayers[id] ? 15 : -15)); saveState(); renderDaily(); }
+    function setWater(n) { const d = getDay(); d.water = (d.water === n) ? n - 1 : n; saveState(); renderDaily(); }
+    function toggleNight(id) {
+      const d = getDay(); d.night[id] = !d.night[id];
+      if (d.night[id]) {
+        state.points += 10; playChime();
+        if (state.lastNightDate !== todayKey()) { state.nightTotal = (state.nightTotal || 0) + 1; state.lastNightDate = todayKey(); }
+      }
+      saveState(); renderDaily(); renderZiyarat();
+    }
+    function toggleRitual(kind, id) { const d = getDay(); d[kind][id] = !d[kind][id]; if (d[kind][id]) state.points += 5; saveState(); renderDaily(); }
+    function toggleTask(id) { const d = getDay(); d.tasks[id] = !d.tasks[id]; state.points = Math.max(0, state.points + (d.tasks[id] ? 10 : -10)); saveState(); renderDaily(); }
+    function toggleHideDone() { state.hideDone = !state.hideDone; saveState(); renderDaily(); }
+    function addUserTask() {
+      const title = document.getElementById("newTaskTitle").value.trim(), time = document.getElementById("newTaskTime").value.trim() || "اليوم";
+      if (!title) { toast("اكتب اسم المهمة"); return; }
+      state.customTasks.push({ id: "u_" + Date.now(), time, title, desc: "مهمة مخصصة", tag: "👑 التزام" });
+      document.getElementById("newTaskTitle").value = ""; document.getElementById("newTaskTime").value = "";
+      saveState(); renderDaily(); toast("✅ تمت إضافة المهمة");
+    }
+    function delUserTask(id) { state.customTasks = state.customTasks.filter(t => t.id !== id); saveState(); renderDaily(); }
+    function addWin() {
+      const inp = document.getElementById("winInput"), txt = inp.value.trim(); if (!txt) return;
+      const n = new Date();
+      state.wins.unshift({ txt, date: `${n.getDate()}/${n.getMonth()+1}` });
+      state.wins = state.wins.slice(0, 30); state.points += 15; inp.value = "";
+      saveState(); renderDaily(); toast("🏆 تم حفظ إنجازك (+15 XP)");
+    }
+    function logSadaqah(amt, label) {
+      const d = getDay();
+      if (!d.sadaqah) {
+        state.points += 15;
+        if (state.lastSadDate !== todayKey()) { state.sadaqahDays = (state.sadaqahDays || 0) + 1; state.lastSadDate = todayKey(); }
+      }
+      d.sadaqah = amt > 0 ? `${amt.toLocaleString()} ${curSym()}` : label;
+      d.sadaqahAmt = (d.sadaqahAmt || 0) + amt;
+      if (amt > 0 && state.modules.tabs.money) {
+        state.ledger.unshift({ id: "tx_s_" + Date.now(), date: todayKey(), type: "out", acc: "pocket", toAcc: "", cat: "صدقة", note: label || "صدقة يومية", amount: amt });
+      }
+      saveState(); playChime(); renderDaily(); renderZiyarat(); renderWallet();
+      toast(`🤲 تقبّل الله صدقتك (+15 XP)`);
+    }
+    function openCustomSadaqahModal() {
+      showModal("🤲 تسجيل صدقة مالية", `أدخل المبلغ (${curSym()}) والنية:`, `<input type="number" id="sadAmtIn" value="1000" style="margin-bottom:8px;" /><input type="text" id="sadNoteIn" placeholder="النية (مثلاً: دفع بلاء وبركة)" />`, [
+        { txt: "توثيق الصدقة", cls: "btn-green", fn: () => {
+          const a = Math.max(0, Number(document.getElementById("sadAmtIn").value) || 0);
+          const n = document.getElementById("sadNoteIn").value.trim() || "صدقة يومية";
+          closeModal(); logSadaqah(a, n);
+        }},
+        { txt: "إلغاء", cls: "btn-ghost", fn: closeModal }
+      ]);
+    }
+    function openNightGuide() { showModal("🌙 دليل صلاة الليل (11 ركعة)", "وقتها من منتصف الليل حتى الفجر:", `<div style="text-align:right;font-size:0.8rem;line-height:1.7;">1. <b>نافلة الليل (8 ركعات):</b> مثنى مثنى كصلاة الصبح.<br>2. <b>الشفع (ركعتان):</b> بلا قنوت.<br>3. <b>الوتر (ركعة واحدة):</b> وفي قنوتها الاستغفار لـ 40 مؤمناً و70 استغفاراً.<br>⚡ <b>للمتعب:</b> تكفي الشفع والوتر (5 دقائق) حتى لا تنقطع العادة.</div>`); }
+    function openSadaqahGuide() { showModal("🤲 آداب الصدقة", "«ما نقصت صدقة من مال»", `<div style="text-align:right;font-size:0.8rem;line-height:1.7;">• صدقة الصباح تدفع البلاء وتبارك في الطريق والرزق.<br>• صدقة السرّ أقرب للإخلاص وتطفئ غضب الرب.<br>• الكلمة الطيبة وإماطة الأذى والابتسامة صدقات يومية مجانية.</div>`); }
+    function eveningCheck() {
+      const d = getDay(), pDone = Object.values(d.prayers).filter(Boolean).length;
+      showModal("⚖️ محاسبة النفس المسائية", `صلواتك اليوم: ${pDone}/5 • إنجاز الجدول: ${d.pct || 0}% • الصدقة: ${d.sadaqah || "لم تُسجّل"}`, "", [{ txt: "الحمد لله — إلى الأمام", cls: "btn-gold", fn: closeModal }]);
+    }
+
+    // =====================================================
+    // 7. HAIBA STUDIO, NAHJ, FITNESS, ZIYARAT, ROADMAP, WALLET
+    // =====================================================
+    function renderHaiba() {
+      const d = getDay();
+      document.getElementById("questText").textContent = HAIBA_QUESTS[state.questIdx % HAIBA_QUESTS.length];
+      const qb = document.getElementById("questDoneBtn");
+      qb.textContent = d.questDone ? "✅ تم تطبيق التحدي اليوم" : "✅ طبّقتُ التحدي اليوم"; qb.disabled = !!d.questDone;
+
+      let done = 0;
+      document.getElementById("haibaList").innerHTML = HAIBA_HABITS.map(h => {
+        const ok = !!d.haiba[h.id]; if (ok) done++;
+        return `<div class="check-row ${ok?"done-row":""}" onclick="toggleHaiba('${h.id}')"><div class="mini-chk">✓</div><div class="row-txt">${h.title}<span class="row-sub">${h.sub}</span></div></div>`;
+      }).join("");
+      document.getElementById("haibaCountBadge").textContent = `${done} / ${HAIBA_HABITS.length}`;
+      document.getElementById("haibaBar").style.width = `${Math.round((done / HAIBA_HABITS.length) * 100)}%`;
+
+      document.getElementById("masterclassGrid").innerHTML = MASTERCLASSES.map(m => `<div class="box-tile"><b>${m.title}</b><p>${m.body}</p></div>`).join("");
+      renderMawaiz();
+    }
+    function toggleHaiba(id) { const d = getDay(); d.haiba[id] = !d.haiba[id]; state.points = Math.max(0, state.points + (d.haiba[id] ? 10 : -10)); saveState(); renderHaiba(); updateHero(); }
+    function completeQuest() { const d = getDay(); if (d.questDone) return; d.questDone = true; state.points += 25; saveState(); playChime(); renderHaiba(); updateHero(); toast("👑 أنجزت تحدي الهيبة (+25 XP)"); }
+    function nextQuest() { state.questIdx = (state.questIdx + 1) % HAIBA_QUESTS.length; saveState(); renderHaiba(); }
+    function setMawaizCat(c, btn) { activeMawaizCat = c; document.querySelectorAll("#mawaizChips .filter-chip").forEach(b => b.classList.remove("active")); btn.classList.add("active"); renderMawaiz(); }
+    function renderMawaiz() {
+      const list = MAWAIZ.filter(m => activeMawaizCat === "all" || m.cat === activeMawaizCat);
+      document.getElementById("mawaizBadge").textContent = `${list.length} موعظة`;
+      document.getElementById("mawaizList").innerHTML = list.map(m => `
+        <div class="sc-card"><span class="badge gold">${m.imam}</span><div class="sc-title">${m.q}</div><div class="sc-block sc-source">💡 ${m.t}</div></div>`).join("");
+    }
+
+    function switchNahjTab(t) {
+      ["sirah","enc","sim","adv","sym"].forEach(x => {
+        document.getElementById("np-" + x).classList.toggle("active", x === t);
+        document.getElementById("st-" + x).classList.toggle("active", x === t);
+      });
+      if (t === "sirah") renderSirah();
+      if (t === "enc") renderScenarios();
+      if (t === "sim") renderSim();
+      if (t === "adv") { buildInstantAdvice(); renderMyCases(); }
+      if (t === "sym") renderSymbols();
+    }
+    function setSirahCat(c, btn) { activeSirahCat = c; document.querySelectorAll("#sirahChips .filter-chip").forEach(b => b.classList.remove("active")); btn.classList.add("active"); renderSirah(); }
+    function renderSirah() {
+      const q = (document.getElementById("sirahInput").value || "").trim().toLowerCase();
+      const list = SIRAH_CASES.filter(s => (activeSirahCat === "all" || s.cat === activeSirahCat) && (!q || `${s.title} ${s.story} ${s.acted} ${s.apply}`.toLowerCase().includes(q)));
+      document.getElementById("sirahBadge").textContent = `${list.length} موقف`;
+      document.getElementById("sirahBox").innerHTML = list.length ? list.map(s => `
+        <div class="sc-card">
+          <span class="badge gold">${s.imam}</span>
+          <div class="sc-title">${s.title}</div>
+          <div class="sc-block sc-source"><b>📖 القصة:</b> ${s.story}</div>
+          <div class="sc-block sc-script"><b>✨ كيف تصرّف (ع):</b> ${s.acted}</div>
+          <div class="sc-block sc-action"><b>🎯 تطبيقك اليوم:</b> ${s.apply}</div>
+        </div>`).join("") : `<p style="text-align:center;color:var(--muted);padding:12px;">جرب كلمة أخرى أو اختر من التصنيفات</p>`;
+    }
+
+    function setScCat(c, btn) { activeScCat = c; document.querySelectorAll("#scChips .filter-chip").forEach(b => b.classList.remove("active")); btn.classList.add("active"); renderScenarios(); }
+    function toggleFavSc(id) { state.favScenarios[id] = !state.favScenarios[id]; saveState(); renderScenarios(); }
+    function renderScenarios() {
+      const q = (document.getElementById("scSearch").value || "").trim().toLowerCase();
+      const list = SCENARIOS.filter(s => {
+        if (activeScCat === "fav" && !state.favScenarios[s.id]) return false;
+        else if (activeScCat !== "all" && activeScCat !== "fav" && s.cat !== activeScCat) return false;
+        return !q || `${s.title} ${s.action} ${s.script} ${s.source}`.toLowerCase().includes(q);
+      });
+      document.getElementById("scCountBadge").textContent = `${list.length} موقف`;
+      document.getElementById("scenariosBox").innerHTML = list.length ? list.map(s => `
+        <div class="sc-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="badge">${s.catLbl}</span>
+            <button class="btn btn-ghost" style="padding:3px 8px;font-size:0.75rem;" onclick="toggleFavSc('${s.id}')">${state.favScenarios[s.id] ? "⭐ محفوظ" : "☆ حفظ"}</button>
+          </div>
+          <div class="sc-title">${s.title}</div>
+          <div class="sc-block sc-action"><b>🎯 التصرف:</b> ${s.action}</div>
+          <div class="sc-block sc-script"><b>💬 رد جاهز:</b> ${s.script}</div>
+          <div class="sc-block sc-source"><b>📜 الأصل:</b> ${s.source}</div>
+          <div class="sc-block sc-avoid"><b>🚫 تجنّب:</b> ${s.avoid}</div>
+        </div>`).join("") : `<p style="text-align:center;color:var(--muted);padding:12px;">لا توجد نتائج</p>`;
+    }
+
+    function renderSim() {
+      const s = SIMS[simIdx];
+      document.getElementById("simScoreBadge").textContent = `${Object.keys(state.simSolved || {}).length} / ${SIMS.length} متقن`;
+      document.getElementById("simBox").innerHTML = `<span class="badge gold">${s.tag}</span><div class="sim-sit">${s.sit}</div>` +
+        s.opts.map((o, i) => `<button class="sim-opt" id="so_${i}" onclick="pickSim(${i})">${o.txt}</button>`).join("") + `<div class="sim-fb" id="simFb"></div>`;
+    }
+    function pickSim(i) {
+      const s = SIMS[simIdx], opt = s.opts[i];
+      s.opts.forEach((o, idx) => { const b = document.getElementById("so_" + idx); b.disabled = true; if (o.ok) b.classList.add("best"); else if (idx === i) b.classList.add("wrong"); });
+      const fb = document.getElementById("simFb");
+      fb.style.background = opt.ok ? "rgba(36,220,146,0.14)" : "rgba(234,185,76,0.14)";
+      fb.style.border = `1px solid ${opt.ok ? "var(--green)" : "var(--gold)"}`;
+      fb.innerHTML = `<b>${opt.ok ? "✅ اختيار مهيب وحكيم!" : "💡 درس مهم:"}</b> ${opt.fb}`; fb.classList.add("show");
+      if (opt.ok && !state.simSolved[simIdx]) { state.simSolved[simIdx] = true; state.points += 20; saveState(); playChime(); updateHero(); }
+    }
+    function stepSim(d) { simIdx = (simIdx + d + SIMS.length) % SIMS.length; renderSim(); }
+
+    function buildInstantAdvice() {
+      const p = document.getElementById("advPerson").value, e = document.getElementById("advEvent").value, m = document.getElementById("advMood").value, g = document.getElementById("advGoal").value;
+      const calm = { angry: "امسك لسانك أول 5 ثوانٍ، اخفض صوتك درجة، وتنفس ببطء.", anxious: "شهيق 4 ثوانٍ ← زفير 6 ثوانٍ، افرد ظهرك، وقل «لا حول ولا قوة إلا بالله».", shy: "قول «لا» بأدب حقك الشرعي والإنساني؛ الحياء لا يعني تضييع حقك.", tired: "اختصر الرد بجملة راقية وأجّل النقاش الطويل لوقت صفاء ذهنك." }[m];
+      const tone = { colleague: "ودود ومنظم بحدود واضحة.", authority: "توقير واحترام مهني مع حديث بالأرقام.", opposite: "رسمي مهذب جداً ومختصر بلا ميانة.", stranger: "حازم ومختصر بلا جدال.", friend: "دافئ وصريح مع الحفاظ على وقتك.", family: "برّ ولين جناح وابتسامة.", merchant: "واضح وموثق بالشروط قبل البدء.", toxic: "بارد هادئ يغلق باب الاستفزاز." }[p];
+      const act = { provocation: "انظر بهدوء لثانيتين وأجب بجملة قصيرة تغلق الباب.", boundary: "اعتذر بجملة واضحة قصيرة بلا تبرير مطوّل.", money: "افصل العاطفة عن المال ووثّق الاتفاق كتابةً.", gossip: "لا تشارك ولا تبتسم؛ غيّر الموضوع واكتم خططك.", panic: "أمّن الهدوء وقسّم المشكلة لأول خطوة عملية.", negotiation: "ابدأ بنقطة اتفاق مشتركة واعرض الأرقام والمنطق بهدوء." }[e];
+      const goalTxt = { boundaries: "حفظ الهيبة ورسم حدود محترمة", calm: "تهدئة الموقف بحكمة ولطف", no: "الاعتذار بثبات دون إحراج", fix: "الاعتذار الصادق السريع وإصلاح الأثر" }[g];
+      document.getElementById("advOutput").innerHTML = `
+        <div class="sc-block sc-source"><b>1️⃣ التهدئة:</b> ${calm}</div>
+        <div class="sc-block sc-action"><b>2️⃣ النبرة (${goalTxt}):</b> ${tone}</div>
+        <div class="sc-block sc-script"><b>3️⃣ الخطوة العملية:</b> ${act}</div>`;
+    }
+    function addMyCase() {
+      const t = document.getElementById("myCaseTitle").value.trim(), l = document.getElementById("myCaseLesson").value.trim();
+      if (!t || !l) { toast("اكتب الموقف والدرس"); return; }
+      state.myCases.unshift({ id: "mc_" + Date.now(), t, l });
+      document.getElementById("myCaseTitle").value = ""; document.getElementById("myCaseLesson").value = "";
+      saveState(); renderMyCases(); toast("✅ تم الحفظ");
+    }
+    function delMyCase(id) { state.myCases = state.myCases.filter(x => x.id !== id); saveState(); renderMyCases(); }
+    function renderMyCases() {
+      document.getElementById("myCasesBox").innerHTML = (state.myCases || []).map(c =>
+        `<div class="sc-card"><div style="display:flex;justify-content:space-between;"><b>${escapeHTML(c.t)}</b><button class="btn btn-ghost" style="padding:2px 7px;color:var(--red);" onclick="delMyCase('${c.id}')">✕</button></div><div class="t-sub" style="margin-top:4px;">💡 ${escapeHTML(c.l)}</div></div>`).join("");
+    }
+    function renderSymbols() {
+      document.getElementById("emblemGallery").innerHTML = EMBLEMS.map(e => `
+        <div class="emblem-card" onclick="selectEmblem('${e.id}')">${e.svg}<b style="font-size:0.75rem;color:var(--gold);display:block;">${e.imam}</b><span style="font-size:0.67rem;color:var(--muted);">${e.trait}</span></div>`).join("");
+      document.getElementById("coreRulesGrid").innerHTML = CORE_RULES.map(r => `<div class="box-tile"><b>${r.title}</b><p>${r.body}</p></div>`).join("");
+    }
+    function selectEmblem(id) {
+      const idx = WISDOMS.findIndex(w => w.emb === id);
+      if (idx >= 0) { state.wisdomIdx = idx; saveState(); renderWisdom(); toast("🕌 تم تحديث الحكمة في الأعلى"); }
+    }
+    function openSosModal() {
+      showModal("🕊️ بروتوكول الهدوء الفوري (30 ثانية)", "توقف عن الكلام الآن واتبع الخطوات:", `<div style="text-align:right;font-size:0.82rem;line-height:1.8;">1. شهيق عميق (4 ثوانٍ) ← حبس (2 ث) ← زفير بطيء (6 ثوانٍ).<br>2. ارخِ كتفيك وفكّك وافتح كفّيك.<br>3. قل بقلبك: <b>«حسبي الله ونعم الوكيل — لا حول ولا قوة إلا بالله»</b>.<br>4. صمتك لـ 3 ثوانٍ يمنحك السيطرة الكاملة.</div>`, [{ txt: "✅ هدأتُ الآن", cls: "btn-green", fn: closeModal }]);
+    }
+
+    // FITNESS
+    function renderFitness() {
+      const s = (state.mealSeed || 0) + new Date().getDate();
+      const slots = [["breakfast","🌅 الفطور"],["snack","🎒 سناك صحي"],["lunch","☀️ الغداء"],["dinner","🌙 عشاء خفيف"]];
+      document.getElementById("mealsGrid").innerHTML = slots.map(([k,lbl], i) => `<div class="box-tile"><b>${lbl}</b><p>${MEAL_POOLS[k][(s + i) % MEAL_POOLS[k].length]}</p></div>`).join("");
+      const wk = getWeek();
+      document.getElementById("workoutList").innerHTML = WORKOUTS.map(w => {
+        const ok = !!wk[w.id];
+        return `<div class="check-row ${ok?"done-row":""}" onclick="toggleWorkout('${w.id}')"><div class="mini-chk">✓</div><div class="row-txt">${w.title}<span class="row-sub">${w.sub}</span></div></div>`;
+      }).join("");
+    }
+    function shuffleMeals() { state.mealSeed = (state.mealSeed || 0) + 1; saveState(); renderFitness(); }
+    function toggleWorkout(id) { const wk = getWeek(); wk[id] = !wk[id]; state.points = Math.max(0, state.points + (wk[id] ? 15 : -15)); saveState(); renderFitness(); updateHero(); }
+
+    // ZIYARAT
+    function renderZiyarat() {
+      const d = getDay();
+      const totSad = (state.ledger || []).filter(x => x.type === "out" && String(x.cat).includes("صدقة")).reduce((a,b) => a + Number(b.amount || 0), 0);
+      document.getElementById("zNightStat").textContent = `${state.nightTotal || 0} ليلة`;
+      document.getElementById("zSadDaysStat").textContent = `${state.sadaqahDays || 0} يوم`;
+      document.getElementById("zSadTotalStat").textContent = `${totSad.toLocaleString()} ${curSym()}`;
+
+      document.getElementById("ziyaratDailyList").innerHTML = ZIYARAT_DAILY.map(z => {
+        const ok = !!d.zDaily[z.id];
+        return `<div class="check-row ${ok?"done-row":""}" onclick="toggleZDaily('${z.id}')"><div class="mini-chk">✓</div><div class="row-txt">${z.title}<span class="row-sub">${z.sub}</span></div></div>`;
+      }).join("");
+      document.getElementById("ziyaratTripsList").innerHTML = (state.ziyaratTrips || []).map(z => `
+        <div class="check-row ${z.done?"done-row":""}" onclick="toggleZTrip('${z.id}')">
+          <div class="mini-chk">✓</div>
+          <div class="row-txt">${escapeHTML(z.title)}<span class="row-sub">${escapeHTML(z.sub || "")}</span></div>
+          <button class="btn btn-ghost" style="padding:2px 7px;color:var(--red);" onclick="event.stopPropagation();delZTrip('${z.id}')">✕</button>
+        </div>`).join("");
+    }
+    function toggleZDaily(id) { const d = getDay(); d.zDaily[id] = !d.zDaily[id]; saveState(); renderZiyarat(); }
+    function toggleZTrip(id) { const z = state.ziyaratTrips.find(x => x.id === id); if (z) { z.done = !z.done; saveState(); renderZiyarat(); } }
+    function addZiyaraTrip() {
+      const inp = document.getElementById("newZiyaraInp"), v = inp.value.trim(); if (!v) return;
+      state.ziyaratTrips.push({ id: "zt_" + Date.now(), title: "🕌 " + v, sub: "مضاف بجدولك", done: false });
+      inp.value = ""; saveState(); renderZiyarat();
+    }
+    function delZTrip(id) { state.ziyaratTrips = state.ziyaratTrips.filter(x => x.id !== id); saveState(); renderZiyarat(); }
+
+    // ROADMAP
+    function renderRoadmap() {
+      document.getElementById("roadmapHeading").textContent = `🗺️ خارطة الطريق: ${state.profile.goal || ""}`;
+      const ms = state.milestones || [], done = ms.filter(x => x.done).length;
+      const pct = ms.length ? Math.round((done / ms.length) * 100) : 0;
+      document.getElementById("roadmapPctBadge").textContent = `${pct}%`;
+      document.getElementById("roadmapBar").style.width = `${pct}%`;
+      document.getElementById("roadmapList").innerHTML = ms.map(m => `
+        <div class="check-row ${m.done?"done-row":""}" onclick="toggleMilestone('${m.id}')">
+          <div class="mini-chk">✓</div><div class="row-txt">${escapeHTML(m.title)}</div>
+          <button class="btn btn-ghost" style="padding:2px 7px;color:var(--red);" onclick="event.stopPropagation();delMilestone('${m.id}')">✕</button>
+        </div>`).join("");
+      document.getElementById("charterList").innerHTML = (state.charter || []).map(c => `
+        <div class="check-row ${c.done?"done-row":""}" onclick="toggleCharter('${c.id}')">
+          <div class="mini-chk">✓</div><div class="row-txt">${escapeHTML(c.title)}</div>
+          <button class="btn btn-ghost" style="padding:2px 7px;color:var(--red);" onclick="event.stopPropagation();delCharter('${c.id}')">✕</button>
+        </div>`).join("");
+    }
+    function toggleMilestone(id) { const m = state.milestones.find(x => x.id === id); if (m) { m.done = !m.done; saveState(); renderRoadmap(); } }
+    function addMilestone() { const i = document.getElementById("newMilestoneInp"), v = i.value.trim(); if (!v) return; state.milestones.push({ id: "m_" + Date.now(), title: v, done: false }); i.value = ""; saveState(); renderRoadmap(); }
+    function delMilestone(id) { state.milestones = state.milestones.filter(x => x.id !== id); saveState(); renderRoadmap(); }
+    function toggleCharter(id) { const c = state.charter.find(x => x.id === id); if (c) { c.done = !c.done; saveState(); renderRoadmap(); } }
+    function addCharterRule() { const i = document.getElementById("newCharterInp"), v = i.value.trim(); if (!v) return; state.charter.push({ id: "ch_" + Date.now(), title: v, done: false }); i.value = ""; saveState(); renderRoadmap(); }
+    function delCharter(id) { state.charter = state.charter.filter(x => x.id !== id); saveState(); renderRoadmap(); }
+
+    // WALLET
+    function setTxType(tp) {
+      currentTxType = tp;
+      document.getElementById("txBtnIn").className = "tx-tab" + (tp === "in" ? " sel-in" : "");
+      document.getElementById("txBtnOut").className = "tx-tab" + (tp === "out" ? " sel-out" : "");
+      document.getElementById("txBtnTr").className = "tx-tab" + (tp === "transfer" ? " sel-tr" : "");
+      document.getElementById("txToAcc").style.display = tp === "transfer" ? "block" : "none";
+    }
+    function addTransaction() {
+      const amt = Number(document.getElementById("txAmount").value);
+      if (!amt || amt <= 0) { toast("أدخل مبلغاً صحيحاً"); return; }
+      const acc = document.getElementById("txAcc").value, toAcc = document.getElementById("txToAcc").value;
+      if (currentTxType === "transfer" && acc === toAcc) { toast("اختر محفظة مختلفة للتحويل"); return; }
+      const cat = document.getElementById("txCat").value, date = document.getElementById("txDate").value || todayKey();
+      const note = document.getElementById("txNote").value.trim() || cat;
+      state.ledger.unshift({ id: "tx_" + Date.now(), date, type: currentTxType, acc, toAcc: currentTxType === "transfer" ? toAcc : "", cat, note, amount: amt });
+      document.getElementById("txAmount").value = ""; document.getElementById("txNote").value = "";
+      state.points += 5; saveState(); renderWallet(); updateHero(); toast("✅ تم توثيق الحركة");
+    }
+    function delTx(id) { state.ledger = state.ledger.filter(x => x.id !== id); saveState(); renderWallet(); }
+    function renderWallet() {
+      const bal = { goal: 0, emerg: 0, pocket: 0 };
+      let sIn = 0, sOut = 0; const cats = {};
+      (state.ledger || []).forEach(t => {
+        const a = Number(t.amount || 0);
+        if (t.type === "in") { bal[t.acc] += a; sIn += a; }
+        else if (t.type === "out") { bal[t.acc] -= a; sOut += a; cats[t.cat] = (cats[t.cat] || 0) + a; }
+        else if (t.type === "transfer") { bal[t.acc] -= a; bal[t.toAcc] += a; }
+      });
+      const sym = curSym();
+      document.getElementById("balGoal").textContent = `${bal.goal.toLocaleString()} ${sym}`;
+      document.getElementById("balEmerg").textContent = `${bal.emerg.toLocaleString()} ${sym}`;
+      document.getElementById("balPocket").textContent = `${bal.pocket.toLocaleString()} ${sym}`;
+      document.getElementById("totalWealthBadge").textContent = `الإجمالي: ${(bal.goal + bal.emerg + bal.pocket).toLocaleString()} ${sym}`;
+      document.getElementById("sumIn").textContent = `+${sIn.toLocaleString()}`;
+      document.getElementById("sumOut").textContent = `-${sOut.toLocaleString()}`;
+      document.getElementById("sumNet").textContent = `${(sIn - sOut).toLocaleString()}`;
+
+      const eb = document.getElementById("expenseBars");
+      eb.innerHTML = sOut > 0 ? Object.entries(cats).sort((a,b) => b[1]-a[1]).slice(0,4).map(([k,v]) => {
+        const p = Math.round((v / sOut) * 100);
+        return `<div style="margin-top:6px;font-size:0.73rem;"><div style="display:flex;justify-content:space-between;"><span>${escapeHTML(k)} (${p}%)</span><b>${v.toLocaleString()} ${sym}</b></div><div class="prog-bar" style="height:5px;"><div class="prog-fill" style="width:${p}%;background:var(--red);"></div></div></div>`;
+      }).join("") : "";
+
+      const q = (document.getElementById("txSearch").value || "").trim().toLowerCase();
+      const ft = document.getElementById("txFilterType").value || "all";
+      const accN = { goal: "🎯 الهدف", emerg: "🛡️ الطوارئ", pocket: "💵 المصروف" };
+      const rows = (state.ledger || []).filter(t => (ft === "all" || t.type === ft) && (!q || `${t.note} ${t.cat} ${t.date}`.toLowerCase().includes(q)));
+      document.getElementById("ledgerBody").innerHTML = rows.length ? rows.map(t => {
+        const col = t.type === "in" ? "var(--green)" : t.type === "out" ? "var(--red)" : "var(--cyan)";
+        const sgn = t.type === "in" ? "+" : t.type === "out" ? "-" : "⇄ ";
+        const acLbl = t.type === "transfer" ? `${accN[t.acc]} ← ${accN[t.toAcc]}` : (accN[t.acc] || t.acc);
+        return `<tr><td>${escapeHTML(t.date)}</td><td>${acLbl}</td><td>${escapeHTML(t.cat)}</td><td>${escapeHTML(t.note)}</td><td style="color:${col};font-weight:800;">${sgn}${Number(t.amount).toLocaleString()} ${sym}</td><td class="no-print"><button class="btn btn-ghost" style="padding:2px 6px;color:var(--red);" onclick="delTx('${t.id}')">🗑️</button></td></tr>`;
+      }).join("") : `<tr><td colspan="6" style="text-align:center;color:var(--muted);padding:14px;">لا توجد حركات مالية بعد</td></tr>`;
+    }
+    function exportCSV() {
+      const rows = [["التاريخ","النوع","المحفظة","التصنيف","البيان","المبلغ"]];
+      (state.ledger || []).forEach(t => rows.push([t.date, t.type, t.acc, t.cat, t.note, t.amount]));
+      const csv = "\uFEFF" + rows.map(r => r.map(v => `"${String(v).replace(/"/g,'""')}"`).join(",")).join("\r\n");
+      const a = document.createElement("a"); a.href = "data:text/csv;charset=utf-8," + encodeURIComponent(csv);
+      a.download = `Mithaq_Ledger_${todayKey()}.csv`; document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      toast("📊 تم تصدير ملف CSV");
+    }
+
+    // TIMER & BACKUP
+    let tDef = 25*60, tRem = 25*60, tEnd = 0, tRun = false, tInt = null;
+    function drawTimer() { document.getElementById("timerDisplay").textContent = `${String(Math.floor(tRem/60)).padStart(2,"0")}:${String(tRem%60).padStart(2,"0")}`; }
+    function syncTimer() {
+      if (!tRun) return;
+      tRem = Math.max(0, Math.ceil((tEnd - Date.now()) / 1000)); drawTimer();
+      if (tRem <= 0) {
+        clearInterval(tInt); tRun = false; document.getElementById("timerBtn").textContent = "▶️ ابدأ الجلسة";
+        state.points += 25; saveState(); playChime(); updateHero();
+        showModal("🏆 أحسنت!", "أتممت جلسة التركيز بنجاح (+25 XP).");
+      }
+    }
+    function setTimer(m) { clearInterval(tInt); tRun = false; tDef = m*60; tRem = tDef; document.getElementById("timerBtn").textContent = "▶️ ابدأ الجلسة"; drawTimer(); }
+    function toggleTimer() {
+      if (tRun) { syncTimer(); clearInterval(tInt); tRun = false; document.getElementById("timerBtn").textContent = "▶️ استكمال"; return; }
+      if (tRem <= 0) tRem = tDef; tEnd = Date.now() + tRem*1000; tRun = true;
+      document.getElementById("timerBtn").textContent = "⏸️ إيقاف مؤقت";
+      scheduleNativeNotif("⏱️ انتهت جلسة التركيز!", "أحسنت يا صاحب الهمّة!", tRem);
+      tInt = setInterval(syncTimer, 500);
+    }
+    function resetTimer() { setTimer(Math.round(tDef / 60)); }
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) syncTimer(); });
+
+    function exportBackup() {
+      const txt = JSON.stringify(state);
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(() => toast("📋 تم نسخ النسخة الاحتياطية!"));
+      else showModal("📋 نسخة احتياطية", "انسخ النص التالي:", `<textarea rows="4" readonly style="direction:ltr;">${escapeHTML(txt)}</textarea>`);
+    }
+    function openRestoreModal() {
+      showModal("📥 استعادة نسخة", "الصق نص النسخة الاحتياطية:", `<textarea id="bkIn" rows="4" style="direction:ltr;"></textarea>`, [
+        { txt: "استعادة", cls: "btn-green", fn: () => {
+          try { state = Object.assign(defaultState(), JSON.parse(document.getElementById("bkIn").value.trim())); saveState(); applyAppearance(); applyModules(); renderAll(); closeModal(); toast("✅ تمت الاستعادة"); }
+          catch(e) { toast("❌ نص غير صالح"); }
+        }},
+        { txt: "إلغاء", cls: "btn-ghost", fn: closeModal }
+      ]);
+    }
+
+    // NAVIGATION, MODAL & CLOCK
+    function openView(id) {
+      activeView = id;
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      const el = document.getElementById("view-" + id); if (el) el.classList.add("active");
+      document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
+      const nb = document.getElementById("nav-" + id); if (nb) nb.classList.add("active");
+      if (id === "haiba") renderHaiba();
+      if (id === "nahj") { renderSirah(); renderScenarios(); renderSim(); buildInstantAdvice(); renderMyCases(); renderSymbols(); }
+      if (id === "fitness") renderFitness();
+      if (id === "ziyarat") renderZiyarat();
+      if (id === "roadmap") renderRoadmap();
+      if (id === "money") renderWallet();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    function showModal(title, msg, extraHtml, btns) {
+      document.getElementById("mTitle").textContent = title;
+      document.getElementById("mMsg").textContent = msg;
+      document.getElementById("mExtra").innerHTML = extraHtml || "";
+      const wrap = document.getElementById("mBtns"); wrap.innerHTML = "";
+      (btns || [{ txt: "إغلاق", cls: "btn-gold", fn: closeModal }]).forEach(b => {
+        const el = document.createElement("button"); el.className = "btn " + b.cls; el.textContent = b.txt; el.onclick = b.fn; wrap.appendChild(el);
+      });
+      document.getElementById("appModal").classList.add("show");
+    }
+    function closeModal() { document.getElementById("appModal").classList.remove("show"); }
+
+    function updateClock() {
+      const n = new Date();
+      let h = n.getHours(), suf = h >= 12 ? "م" : "ص"; h = h % 12 || 12;
+      const t = `${h}:${String(n.getMinutes()).padStart(2,"0")} ${suf}`;
+      const days = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+      const dt = `${days[n.getDay()]} ${n.getDate()}/${n.getMonth()+1}/${n.getFullYear()}`;
+      document.getElementById("liveClock").textContent = t;
+      document.getElementById("liveDate").textContent = dt;
+      document.getElementById("calmClock").textContent = t;
+      document.getElementById("calmDate").textContent = dt;
+    }
+
+    function renderAll() {
+      renderCalmApps(); renderWisdom(); renderDaily(); renderHaiba();
+      renderSirah(); renderScenarios(); renderSim(); buildInstantAdvice(); renderMyCases(); renderSymbols();
+      renderFitness(); renderZiyarat(); renderRoadmap(); renderWallet(); updatePinBtn();
+    }
+
+    // INIT
+    document.getElementById("txDate").value = todayKey();
+    fillCitySelect();
+    applyAppearance();
+    applyModules();
+    updateClock();
+    setInterval(updateClock, 15000);
+    renderAll();
+    if (!state.onboarded) reopenOnboarding();
+    else if (state.pinCode) document.getElementById("pinLockOverlay").classList.add("show");
+  </script>
+</body>
+</html>
